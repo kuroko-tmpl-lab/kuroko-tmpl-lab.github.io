@@ -21,9 +21,7 @@
 <label for="want">（逆算）手元に残したい金額（円）</label><input id="want" type="number" inputmode="numeric" min="0" value="1000">
 <button id="go" type="button">計算する</button><div id="out" class="result" aria-live="polite"></div></div>
 <h2>あわせて使いたいツール</h2><div class="list"><a href="../mokuhyo-uriage/"><strong>目標 必要販売数</strong><span>目標利益から、必要な販売数と売上の目安を計算します。</span></a><a href="../rieki-ritsu/"><strong>利益率 原価率</strong><span>原価と販売価格から利益率を計算します。目標の利益率から販売価格の逆算もできます。</span></a><a href="../jikyu/"><strong>実質時給</strong><span>報酬と作業時間から、経費・手数料を引いた実質時給を計算します。</span></a></div>
-<div class="cta"><strong>収支の記録も、スプレッドシートで楽に。</strong><br>
-<span class="small">経費・売上・未入金を1つのファイルで管理できる「個人事業・副業向け 収支管理テンプレ」をBOOTHで販売予定です。</span><br>
-<a class="btn" href="https://kuroko-tmpl.booth.pm/" rel="noopener" target="_blank">BOOTHショップを見る</a></div>
+<div class="cta"><strong>記録・書類づくりをもっと楽に</strong><br><span class="small">請求書づくりの手間を減らしたい方向けのExcelテンプレートです（インボイス記載欄・消費税計算つき）。</span><br><a class="btn" href="https://kuroko-tmpl.booth.pm/items/9421119" rel="noopener" target="_blank">見積書・請求書・納品書テンプレート（BOOTH）</a></div>
 <h2>計算のしかた・ポイント</h2><p>フリマ、デジタル商品の販売サイト、クラウドソーシングなどでは、販売価格から手数料が差し引かれます。手数料が「販売価格×料率」＋「1件ごとの固定額」の形式なら、手元に残る額は <code>販売価格 − 販売価格×料率 − 固定額</code> で求まります。</p>
 <p>逆に「手元にこの金額を残したい」場合は、<code>(残したい額 + 固定額) ÷ (1 − 料率)</code> を目安に販売価格を決め、端数を調整します。当ツールは1円単位で確認しながら最小の価格を表示します。手数料の端数処理はサービスにより異なるため、数円の差が出ることがあります。</p>
 <h2>よくある質問</h2><h3>手数料率はいくらを入れればよいですか？</h3><p>各サービスの公式な手数料ページで確認した数値を入力してください。料率は改定されることがあるため、当サイトでは特定サービスの料率を示していません。</p><h3>手数料に消費税はかかりますか？</h3><p>サービスによって、表示の手数料が税込か税別かが異なります。公式の表示を確認し、税込の料率で入力すると実際に近くなります。</p><h3>振込手数料や出金手数料も含められますか？</h3><p>出金時にかかる手数料は別途引かれることが多いので、「手元に残る額」からさらに差し引いて考えてください。</p>
