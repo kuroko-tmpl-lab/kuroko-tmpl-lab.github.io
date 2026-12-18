@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>源泉徴収税額 計算ツール（報酬・税込税抜・手取りから逆算）</title>
+<meta name="description" content="フリーランス・個人事業主への報酬にかかる源泉徴収税額（10.21%／100万円超は20.42%）を自動計算。税込・税抜の区別、手取り額からの逆算にも対応。無料・登録不要。">
+<link rel="canonical" href="https://kuroko-tmpl-lab.github.io/gensen/">
+<meta property="og:type" content="website"><meta property="og:title" content="源泉徴収税額 計算ツール（報酬・税込税抜・手取りから逆算）">
+<meta property="og:description" content="フリーランス・個人事業主への報酬にかかる源泉徴収税額（10.21%／100万円超は20.42%）を自動計算。税込・税抜の区別、手取り額からの逆算にも対応。無料・登録不要。"><meta property="og:url" content="https://kuroko-tmpl-lab.github.io/gensen/">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="../assets/style.css">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebSite", "name": "個人事業・副業の無料かんたん計算ツール", "url": "https://kuroko-tmpl-lab.github.io/"}, {"@context": "https://schema.org", "@type": "WebApplication", "name": "報酬の源泉徴収税額 かんたん計算", "url": "https://kuroko-tmpl-lab.github.io/gensen/", "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "inLanguage": "ja", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "JPY"}, "description": "フリーランス・個人事業主への報酬にかかる源泉徴収税額（10.21%／100万円超は20.42%）を自動計算。税込・税抜の区別、手取り額からの逆算にも対応。無料・登録不要。"}]</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "源泉徴収は誰が行うのですか？", "acceptedAnswer": {"@type": "Answer", "text": "報酬を支払う側（個人事業主・法人）が、報酬から差し引いて税務署に納付します。支払われる側は、確定申告で源泉徴収された税額を差し引いて精算します。"}}, {"@type": "Question", "name": "消費税は源泉徴収の対象に含まれますか？", "acceptedAnswer": {"@type": "Answer", "text": "請求書等で報酬と消費税額が明確に区分されていれば、消費税を除いた金額が対象です。区分されていない場合は税込金額が対象になります。"}}, {"@type": "Question", "name": "100万円を超える場合の計算は？", "acceptedAnswer": {"@type": "Answer", "text": "100万円を超える部分に20.42%を掛け、102,100円を加えます。当ツールで自動計算できます。"}}, {"@type": "Question", "name": "源泉徴収の対象になる報酬は？", "acceptedAnswer": {"@type": "Answer", "text": "原稿料・講演料・デザイン料・弁護士や税理士等への報酬など、所得税法で定められた報酬・料金が対象です。内容により対象・対象外が分かれるため、国税庁の案内で確認してください。"}}, {"@type": "Question", "name": "法人に支払う場合も源泉徴収が必要ですか？", "acceptedAnswer": {"@type": "Answer", "text": "報酬の源泉徴収は、原則として個人への支払が対象です（一部例外があります）。詳しくは国税庁の案内を確認してください。"}}, {"@type": "Question", "name": "源泉徴収した税金はいつまでに納めますか？", "acceptedAnswer": {"@type": "Answer", "text": "原則として、支払った月の翌月10日までに納付します。常時10人未満の事業者は、納期の特例（年2回）を使える場合があります。"}}]}</script>
+</head><body><header class="site"><div class="wrap"><a class="logo" href="../">個人事業・副業の無料かんたん計算ツール</a>
+<nav class="top"><a href="../gensen/">源泉徴収</a><a href="../shohizei/">消費税</a><a href="../aoiro-koujo/">青色控除</a><a href="../#tools">ツール一覧</a></nav></div></header><main><div class="wrap"><p class="small"><a href="../">トップ</a> › 源泉徴収 計算</p>
+<h1>報酬の源泉徴収税額 かんたん計算</h1><p class="lead">原稿料・デザイン料・講演料などの報酬から差し引く源泉所得税（復興特別所得税込み）を計算します。</p>
+<div class="notice">この計算結果は<strong>目安</strong>です。税務上の判断を保証するものではありません。実際の申告・支払いは、国税庁の最新情報で確認するか、税務署・税理士にご相談ください。（最終更新: 2026-12-17）</div>
+<div class="card"><div class="row"><div><label for="mode">金額の種類</label><select id="mode">
+<option value="excl">税抜の報酬額を入力（消費税は別に請求）</option>
+<option value="incl">税込額を入力（請求書で消費税が区分されている）</option>
+<option value="nosplit">税込額を入力（消費税が区分されていない）</option>
+<option value="net">手取り額（振込額）から逆算（消費税なし）</option></select></div>
+<div><label for="amt">金額（円）</label><input id="amt" type="number" inputmode="numeric" min="0" step="1" value="100000"></div></div>
+<div class="row"><div><label for="rate">消費税率（区分がある場合）</label><select id="rate"><option value="0.10">10%</option><option value="0.08">8%（軽減税率）</option></select></div></div>
+<button id="go" type="button">計算する</button><div id="out" class="result" aria-live="polite"></div></div>
+<h2>あわせて使いたいツール</h2><div class="list"><a href="../shohizei/"><strong>消費税 税込税抜</strong><span>税込金額と税抜金額を相互に変換します。端数処理は切り捨て・四捨五入・切り上げから選べます。</span></a><a href="../jikyu/"><strong>実質時給</strong><span>報酬と作業時間から、経費・手数料を引いた実質時給を計算します。</span></a><a href="../tesuryo/"><strong>手数料 手取り</strong><span>手数料率と固定手数料を入れて、手元に残る額を計算します。希望額から必要な販売価格も逆算できます。</span></a></div>
+<div class="cta"><strong>収支の記録も、スプレッドシートで楽に。</strong><br>
+<span class="small">経費・売上・未入金を1つのファイルで管理できる「個人事業・副業向け 収支管理テンプレ」をBOOTHで販売予定です。</span><br>
+<a class="btn" href="https://kuroko-tmpl.booth.pm/" rel="noopener" target="_blank">BOOTHショップを見る</a></div>
+<h2>計算のしかた・ポイント</h2><p>報酬にかかる源泉所得税は、同一人に対する1回の支払金額が100万円以下なら<strong>支払金額×10.21%</strong>、100万円を超える部分は<strong>20.42%</strong>（<code>(支払金額−100万円)×20.42%＋102,100円</code>）で、1円未満は切り捨てです（復興特別所得税を含む）。</p>
+<p>請求書で消費税額が明確に区分されている場合は、消費税を除いた金額が源泉徴収の対象です。区分されていない場合は税込金額が対象になります。</p>
+<p>手取り額が決まっている「手取り契約」では、手取り額から支払金額を逆算します（手取り897,900円以下は ÷0.8979、それを超える場合は (手取り−102,100)÷0.7958）。</p>
+<p class="small">源泉徴収の対象になる報酬は、原稿料・デザイン料・講演料・弁護士等の報酬などに限られ、内容により対象外のものもあります。対象かどうかは国税庁の案内で確認してください。</p>
+<h2>よくある質問</h2><h3>源泉徴収は誰が行うのですか？</h3><p>報酬を支払う側（個人事業主・法人）が、報酬から差し引いて税務署に納付します。支払われる側は、確定申告で源泉徴収された税額を差し引いて精算します。</p><h3>消費税は源泉徴収の対象に含まれますか？</h3><p>請求書等で報酬と消費税額が明確に区分されていれば、消費税を除いた金額が対象です。区分されていない場合は税込金額が対象になります。</p><h3>100万円を超える場合の計算は？</h3><p>100万円を超える部分に20.42%を掛け、102,100円を加えます。当ツールで自動計算できます。</p><h3>源泉徴収の対象になる報酬は？</h3><p>原稿料・講演料・デザイン料・弁護士や税理士等への報酬など、所得税法で定められた報酬・料金が対象です。内容により対象・対象外が分かれるため、国税庁の案内で確認してください。</p><h3>法人に支払う場合も源泉徴収が必要ですか？</h3><p>報酬の源泉徴収は、原則として個人への支払が対象です（一部例外があります）。詳しくは国税庁の案内を確認してください。</p><h3>源泉徴収した税金はいつまでに納めますか？</h3><p>原則として、支払った月の翌月10日までに納付します。常時10人未満の事業者は、納期の特例（年2回）を使える場合があります。</p>
+<h2>参考（公的情報）</h2><ul><li><a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/gensen/2795.htm" rel="noopener" target="_blank">国税庁 タックスアンサー No.2795 原稿料や講演料等を支払ったとき</a></li><li><a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/gensen/2792_qa.htm" rel="noopener" target="_blank">国税庁 No.2792 源泉所得税の税額の求め方（手取り契約）</a></li></ul>
+<p class="small">最終更新: 2026-12-17。制度は改正されることがあります。最新の情報は必ず公的ページでご確認ください。</p>
+<h2>そのほかのツール</h2><div class="list"><a href="../keihi-anbun/"><strong>経費 按分</strong></a><a href="../aoiro-koujo/"><strong>青色申告 65万円</strong></a><a href="../fukugyo-20man/"><strong>副業 20万円</strong></a><a href="../inshi-ryoshusho/"><strong>領収書 印紙</strong></a><a href="../genka-shokyaku/"><strong>減価償却 定額法</strong></a><a href="../hiwari/"><strong>日割り計算</strong></a><a href="../rieki-ritsu/"><strong>利益率 原価率</strong></a><a href="../mokuhyo-uriage/"><strong>目標 必要販売数</strong></a></div></div></main><footer><div class="wrap">
+<p>※当サイトの計算結果は目安であり、税務・法律上の助言ではありません。利用により生じた損害について責任を負いかねます。</p>
+<p><a href="../about/">運営者情報・免責事項</a> ／ <a href="../privacy/">プライバシーポリシー</a></p>
+<p>© 2026 個人事業・副業の無料かんたん計算ツール</p></div></footer><script src="../assets/calc.js"></script>
+<script>
+
+var $=function(i){return document.getElementById(i)};
+function run(){
+ var a=parseInt($('amt').value,10)||0,m=$('mode').value,r=parseFloat($('rate').value),y=Calc.yen,h='';
+ if(a<=0){$('out').innerHTML='金額を入力してください。';return;}
+ if(m==='net'){var g=Calc.grossFromNet(a);
+  h='<table><tr><td>支払金額（源泉前）</td><td>'+y(g.gross)+'</td></tr><tr><td>源泉徴収税額</td><td>'+y(g.withheld)+'</td></tr><tr><td>手取り額</td><td>'+y(g.net)+'</td></tr></table>'+(g.exact?'':'<p class="small">手取り額がぴったり一致する支払金額がないため、最も近い額を表示しています。</p>');
+ }else{var d=Calc.gensenInvoice(a,m,r);
+  h='<table><tr><td>源泉徴収の対象額</td><td>'+y(d.base)+'</td></tr>'+(m==='nosplit'?'':'<tr><td>消費税額</td><td>'+y(d.tax)+'</td></tr>')+'<tr><td>請求額（税込）</td><td>'+y(d.total)+'</td></tr><tr><td>源泉徴収税額</td><td>'+y(d.withheld)+'</td></tr><tr><td class="big">お支払い額（振込額）</td><td class="big">'+y(d.pay)+'</td></tr></table>';}
+ $('out').innerHTML=h;}
+$('go').onclick=run;['amt','mode','rate'].forEach(function(i){$(i).addEventListener('input',run)});run();
+</script></body></html>

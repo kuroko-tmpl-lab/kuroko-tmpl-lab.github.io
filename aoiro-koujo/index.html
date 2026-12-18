@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>青色申告特別控除 目安チェック（10万・55万・65万・75万円）</title>
+<meta name="description" content="青色申告特別控除（10万・55万・65万円、令和9年分以降は75万円）がいくらになるか、条件の質問に答えて目安をチェック。令和8年分と令和9年分の違いも。無料・登録不要。">
+<link rel="canonical" href="https://kuroko-tmpl-lab.github.io/aoiro-koujo/">
+<meta property="og:type" content="website"><meta property="og:title" content="青色申告特別控除 目安チェック（10万・55万・65万・75万円）">
+<meta property="og:description" content="青色申告特別控除（10万・55万・65万円、令和9年分以降は75万円）がいくらになるか、条件の質問に答えて目安をチェック。令和8年分と令和9年分の違いも。無料・登録不要。"><meta property="og:url" content="https://kuroko-tmpl-lab.github.io/aoiro-koujo/">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="../assets/style.css">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebSite", "name": "個人事業・副業の無料かんたん計算ツール", "url": "https://kuroko-tmpl-lab.github.io/"}, {"@context": "https://schema.org", "@type": "WebApplication", "name": "青色申告特別控除 いくら？ 目安チェック", "url": "https://kuroko-tmpl-lab.github.io/aoiro-koujo/", "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "inLanguage": "ja", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "JPY"}, "description": "青色申告特別控除（10万・55万・65万円、令和9年分以降は75万円）がいくらになるか、条件の質問に答えて目安をチェック。令和8年分と令和9年分の違いも。無料・登録不要。"}]</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "青色申告にするにはどうすればよいですか？", "acceptedAnswer": {"@type": "Answer", "text": "原則として、青色申告をしようとする年の3月15日まで（新規開業は開業から2か月以内）に「青色申告承認申請書」を税務署に提出します。"}}, {"@type": "Question", "name": "55万円控除はなくなりますか？", "acceptedAnswer": {"@type": "Answer", "text": "令和9年分以後の見直しで、書面申告の複式簿記は10万円となる予定です。令和8年分までは従来のルールです。"}}, {"@type": "Question", "name": "赤字でも青色申告のメリットはありますか？", "acceptedAnswer": {"@type": "Answer", "text": "青色申告では、赤字（純損失）を翌年以降3年間繰り越せる制度などがあります。控除は所得を上限とするため、赤字のときは控除しきれない部分が出ます。"}}, {"@type": "Question", "name": "開業した年の青色申告の届出期限は？", "acceptedAnswer": {"@type": "Answer", "text": "原則として、事業開始から2か月以内に「青色申告承認申請書」を提出します。"}}]}</script>
+</head><body><header class="site"><div class="wrap"><a class="logo" href="../">個人事業・副業の無料かんたん計算ツール</a>
+<nav class="top"><a href="../gensen/">源泉徴収</a><a href="../shohizei/">消費税</a><a href="../aoiro-koujo/">青色控除</a><a href="../#tools">ツール一覧</a></nav></div></header><main><div class="wrap"><p class="small"><a href="../">トップ</a> › 青色申告 65万円</p>
+<h1>青色申告特別控除 いくら？ 目安チェック</h1><p class="lead">いくつかの質問に答えるだけで、青色申告特別控除の目安額と、おおまかな節税額の目安を表示します。</p>
+<div class="notice">この計算結果は<strong>目安</strong>です。税務上の判断を保証するものではありません。実際の申告・支払いは、国税庁の最新情報で確認するか、税務署・税理士にご相談ください。（最終更新: 2026-12-17）</div>
+<div class="card"><div class="row"><div><label for="year">対象の年分</label><select id="year"><option value="2026">令和8年分（2026年分・2027年3月申告）</option><option value="2027">令和9年分以降（2027年分〜）</option></select></div>
+<div><label for="rt">所得税＋住民税のおおまかな税率（節税額の目安用）</label><select id="rt"><option value="0.15">約15%</option><option value="0.20" selected>約20%</option><option value="0.30">約30%</option><option value="0.40">約40%</option></select></div></div>
+<label class="check"><input type="checkbox" id="aoiro" checked> 青色申告承認申請書を提出し、承認されている</label>
+<label class="check"><input type="checkbox" id="jigyo" checked> 事業所得、または事業的規模の不動産所得である</label>
+<label class="check"><input type="checkbox" id="fuku" checked> 複式簿記（仕訳帳・総勘定元帳など）で記帳している</label>
+<label class="check"><input type="checkbox" id="etax"> e-Taxで電子申告する</label>
+<label class="check"><input type="checkbox" id="yuryo"> 優良な電子帳簿保存の届出・要件を満たす（令和9年分は請求書データ等との自動連携も含む）</label>
+<label class="check"><input type="checkbox" id="ontime" checked> 申告期限内（原則3月15日まで）に申告する</label>
+<label class="check"><input type="checkbox" id="genkin"> 現金主義による所得計算の特例を受けている</label>
+<label class="check" id="r1000"><input type="checkbox" id="over1000"> 前々年の事業所得に係る収入が1,000万円を超える（簡易簿記の場合）</label>
+<button id="go" type="button">判定する</button><div id="out" class="result" aria-live="polite"></div></div>
+<h2>あわせて使いたいツール</h2><div class="list"><a href="../fukugyo-20man/"><strong>副業 20万円</strong><span>給与をもらっている方の副業について、所得（収入−経費）が20万円を超えるかを確認します。</span></a><a href="../keihi-anbun/"><strong>経費 按分</strong><span>自宅の家賃や通信費など、事業とプライベートで共用している費用の「事業分」を計算します。</span></a><a href="../genka-shokyaku/"><strong>減価償却 定額法</strong><span>取得価額・耐用年数・使い始めた月を入れると、定額法での年ごとの減価償却費を一覧にします。</span></a></div>
+<div class="cta"><strong>収支の記録も、スプレッドシートで楽に。</strong><br>
+<span class="small">経費・売上・未入金を1つのファイルで管理できる「個人事業・副業向け 収支管理テンプレ」をBOOTHで販売予定です。</span><br>
+<a class="btn" href="https://kuroko-tmpl.booth.pm/" rel="noopener" target="_blank">BOOTHショップを見る</a></div>
+<h2>計算のしかた・ポイント</h2><p>青色申告特別控除は、青色申告をする事業者が、記帳などの要件を満たすと所得から差し引ける控除です。令和8年分までは、<strong>65万円</strong>（複式簿記＋e-Taxまたは優良な電子帳簿保存）、<strong>55万円</strong>（複式簿記・書面申告）、<strong>10万円</strong>（それ以外）です。</p>
+<p>令和8年度税制改正により、令和9年分（2027年分）以後は、<strong>75万円</strong>（複式簿記＋e-Tax＋優良な電子帳簿保存など）、<strong>65万円</strong>（複式簿記＋e-Tax）、書面申告は<strong>10万円</strong>へと見直される予定です。当ツールは、公表されている内容に基づく目安です。正式な要件は国税庁の最新案内で確認してください。</p>
+<p class="small">令和8年分（今回の確定申告）で65万円の控除を受けるには、e-Taxでの申告が現実的な選択肢です。</p>
+<h2>よくある質問</h2><h3>青色申告にするにはどうすればよいですか？</h3><p>原則として、青色申告をしようとする年の3月15日まで（新規開業は開業から2か月以内）に「青色申告承認申請書」を税務署に提出します。</p><h3>55万円控除はなくなりますか？</h3><p>令和9年分以後の見直しで、書面申告の複式簿記は10万円となる予定です。令和8年分までは従来のルールです。</p><h3>赤字でも青色申告のメリットはありますか？</h3><p>青色申告では、赤字（純損失）を翌年以降3年間繰り越せる制度などがあります。控除は所得を上限とするため、赤字のときは控除しきれない部分が出ます。</p><h3>開業した年の青色申告の届出期限は？</h3><p>原則として、事業開始から2か月以内に「青色申告承認申請書」を提出します。</p>
+<h2>参考（公的情報）</h2><ul><li><a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/2072.htm" rel="noopener" target="_blank">国税庁 タックスアンサー No.2072 青色申告制度</a></li><li><a href="https://www.nta.go.jp/taxes/shiraberu/shinkoku/kojin_jigyo/0026011-122.pdf" rel="noopener" target="_blank">国税庁 【令和9年分の確定申告から適用】青色申告特別控除の適用判定フローチャート</a></li><li><a href="https://www.mof.go.jp/tax_policy/summary/tins/r8kaiseinoukan.pdf" rel="noopener" target="_blank">財務省 令和8年度税制改正の大綱（概要）</a></li></ul>
+<p class="small">最終更新: 2026-12-17。制度は改正されることがあります。最新の情報は必ず公的ページでご確認ください。</p>
+<h2>そのほかのツール</h2><div class="list"><a href="../gensen/"><strong>源泉徴収 計算</strong></a><a href="../shohizei/"><strong>消費税 税込税抜</strong></a><a href="../inshi-ryoshusho/"><strong>領収書 印紙</strong></a><a href="../tesuryo/"><strong>手数料 手取り</strong></a><a href="../hiwari/"><strong>日割り計算</strong></a><a href="../rieki-ritsu/"><strong>利益率 原価率</strong></a><a href="../jikyu/"><strong>実質時給</strong></a><a href="../mokuhyo-uriage/"><strong>目標 必要販売数</strong></a></div></div></main><footer><div class="wrap">
+<p>※当サイトの計算結果は目安であり、税務・法律上の助言ではありません。利用により生じた損害について責任を負いかねます。</p>
+<p><a href="../about/">運営者情報・免責事項</a> ／ <a href="../privacy/">プライバシーポリシー</a></p>
+<p>© 2026 個人事業・副業の無料かんたん計算ツール</p></div></footer><script src="../assets/calc.js"></script>
+<script>
+
+var $=function(i){return document.getElementById(i)};
+function run(){
+ var o={year:parseInt($('year').value,10),aoiro:$('aoiro').checked,jigyo:$('jigyo').checked,fukushiki:$('fuku').checked,etax:$('etax').checked,yuryo:$('yuryo').checked,ontime:$('ontime').checked,genkin:$('genkin').checked,over1000:$('over1000').checked};
+ var r=Calc.aoiro(o),rt=parseFloat($('rt').value),sv=Math.round(r.amount*10000*rt);
+ var h='<table><tr><td class="big">控除額の目安</td><td class="big">'+r.amount+'万円</td></tr><tr><td>おおまかな節税額の目安</td><td>'+Calc.yen(sv)+'</td></tr></table>';
+ if(r.note.length)h+='<ul>'+r.note.map(function(n){return '<li>'+n+'</li>'}).join('')+'</ul>';
+ h+='<p class="small">控除は、その所得の金額が上限です（所得を超える控除はできません）。節税額は税率を掛けた概算です。</p>';
+ $('out').innerHTML=h;}
+$('go').onclick=run;document.querySelectorAll('input,select').forEach(function(e){e.addEventListener('input',run)});run();
+</script></body></html>

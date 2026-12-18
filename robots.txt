@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kuroko-tmpl-lab.github.io/sitemap.xml

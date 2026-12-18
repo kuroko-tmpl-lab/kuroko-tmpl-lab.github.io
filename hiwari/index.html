@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>日割り計算ツール（家賃・月額料金・報酬の日割り）</title>
+<meta name="description" content="月額（家賃・サービス料・報酬など）の日割り額を計算。基準日数は30日・28〜31日・年額÷365日から選択。無料・登録不要。">
+<link rel="canonical" href="https://kuroko-tmpl-lab.github.io/hiwari/">
+<meta property="og:type" content="website"><meta property="og:title" content="日割り計算ツール（家賃・月額料金・報酬の日割り）">
+<meta property="og:description" content="月額（家賃・サービス料・報酬など）の日割り額を計算。基準日数は30日・28〜31日・年額÷365日から選択。無料・登録不要。"><meta property="og:url" content="https://kuroko-tmpl-lab.github.io/hiwari/">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="../assets/style.css">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebSite", "name": "個人事業・副業の無料かんたん計算ツール", "url": "https://kuroko-tmpl-lab.github.io/"}, {"@context": "https://schema.org", "@type": "WebApplication", "name": "日割り かんたん計算", "url": "https://kuroko-tmpl-lab.github.io/hiwari/", "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "inLanguage": "ja", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "JPY"}, "description": "月額（家賃・サービス料・報酬など）の日割り額を計算。基準日数は30日・28〜31日・年額÷365日から選択。無料・登録不要。"}]</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "日割りの基準日数は法律で決まっていますか？", "acceptedAnswer": {"@type": "Answer", "text": "一般的な決まりはなく、契約書や利用規約で定められた方法に従います。定めがない場合は、当事者で取り決めます。"}}, {"@type": "Question", "name": "端数は切り捨てですか？", "acceptedAnswer": {"@type": "Answer", "text": "当ツールは切り捨てで表示しています。契約により四捨五入や切り上げの場合があります。"}}]}</script>
+</head><body><header class="site"><div class="wrap"><a class="logo" href="../">個人事業・副業の無料かんたん計算ツール</a>
+<nav class="top"><a href="../gensen/">源泉徴収</a><a href="../shohizei/">消費税</a><a href="../aoiro-koujo/">青色控除</a><a href="../#tools">ツール一覧</a></nav></div></header><main><div class="wrap"><p class="small"><a href="../">トップ</a> › 日割り計算</p>
+<h1>日割り かんたん計算</h1><p class="lead">月額と利用日数を入れて、日割り額を計算します。基準日数は選べます。</p>
+<div class="notice">この計算結果は<strong>目安</strong>です。税務上の判断を保証するものではありません。実際の申告・支払いは、国税庁の最新情報で確認するか、税務署・税理士にご相談ください。（最終更新: 2026-12-17）</div>
+<div class="card"><div class="row"><div><label for="mon">月額（円）</label><input id="mon" type="number" inputmode="numeric" min="0" value="80000"></div>
+<div><label for="use">利用日数（日）</label><input id="use" type="number" min="0" value="12"></div></div>
+<label for="base">日割りの基準日数</label><select id="base"><option value="30">30日で計算</option><option value="28">28日（2月）</option><option value="29">29日（うるう年の2月）</option><option value="31">31日</option><option value="365">年額の365日で計算（月額×12÷365）</option></select>
+<button id="go" type="button">計算する</button><div id="out" class="result" aria-live="polite"></div></div>
+<h2>あわせて使いたいツール</h2><div class="list"><a href="../keihi-anbun/"><strong>経費 按分</strong><span>自宅の家賃や通信費など、事業とプライベートで共用している費用の「事業分」を計算します。</span></a><a href="../shohizei/"><strong>消費税 税込税抜</strong><span>税込金額と税抜金額を相互に変換します。端数処理は切り捨て・四捨五入・切り上げから選べます。</span></a></div>
+<div class="cta"><strong>収支の記録も、スプレッドシートで楽に。</strong><br>
+<span class="small">経費・売上・未入金を1つのファイルで管理できる「個人事業・副業向け 収支管理テンプレ」をBOOTHで販売予定です。</span><br>
+<a class="btn" href="https://kuroko-tmpl.booth.pm/" rel="noopener" target="_blank">BOOTHショップを見る</a></div>
+<h2>計算のしかた・ポイント</h2><p>月の途中で使い始めた・やめた場合の家賃、サービス料、報酬などは、<code>月額 ÷ 基準日数 × 利用日数</code>で日割り計算します。基準日数は、その月の実際の日数、30日固定、年額を365日で割る方法など、契約によって異なります。</p>
+<p>事業用に家賃を按分する場合の日割りなど、経費の計算にも使えます。端数は、一般的に切り捨てで表示しています（契約の定めがある場合はそれに従ってください）。</p>
+<h2>よくある質問</h2><h3>日割りの基準日数は法律で決まっていますか？</h3><p>一般的な決まりはなく、契約書や利用規約で定められた方法に従います。定めがない場合は、当事者で取り決めます。</p><h3>端数は切り捨てですか？</h3><p>当ツールは切り捨てで表示しています。契約により四捨五入や切り上げの場合があります。</p>
+<h2>参考（公的情報）</h2><ul><li><a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/2210.htm" rel="noopener" target="_blank">国税庁 No.2210 やさしい所得税（必要経費）</a></li></ul>
+<p class="small">最終更新: 2026-12-17。制度は改正されることがあります。最新の情報は必ず公的ページでご確認ください。</p>
+<h2>そのほかのツール</h2><div class="list"><a href="../gensen/"><strong>源泉徴収 計算</strong></a><a href="../aoiro-koujo/"><strong>青色申告 65万円</strong></a><a href="../fukugyo-20man/"><strong>副業 20万円</strong></a><a href="../inshi-ryoshusho/"><strong>領収書 印紙</strong></a><a href="../genka-shokyaku/"><strong>減価償却 定額法</strong></a><a href="../tesuryo/"><strong>手数料 手取り</strong></a><a href="../rieki-ritsu/"><strong>利益率 原価率</strong></a><a href="../jikyu/"><strong>実質時給</strong></a><a href="../mokuhyo-uriage/"><strong>目標 必要販売数</strong></a></div></div></main><footer><div class="wrap">
+<p>※当サイトの計算結果は目安であり、税務・法律上の助言ではありません。利用により生じた損害について責任を負いかねます。</p>
+<p><a href="../about/">運営者情報・免責事項</a> ／ <a href="../privacy/">プライバシーポリシー</a></p>
+<p>© 2026 個人事業・副業の無料かんたん計算ツール</p></div></footer><script src="../assets/calc.js"></script>
+<script>
+var $=function(i){return document.getElementById(i)};
+
+function run(){var m=parseInt($('mon').value,10)||0,u=parseFloat($('use').value)||0,b=parseInt($('base').value,10),y=Calc.yen,v;
+ if(m<=0){$('out').innerHTML='月額を入力してください。';return;}
+ if(b===365){v=Math.floor(m*12*u/365);}else v=Calc.hiwari(m,b,u);
+ $('out').innerHTML='<table><tr><td>1日あたり</td><td>'+y(b===365?Math.floor(m*12/365):Math.floor(m/b))+'</td></tr><tr><td class="big">日割り額</td><td class="big">'+y(v)+'</td></tr></table><p class="small">契約書や請求書に日割りの方法（日数の基準・端数処理）が書かれている場合は、そちらに従ってください。</p>';}
+$('go').onclick=run;['mon','use','base'].forEach(function(i){$(i).addEventListener('input',run)});run();
+</script></body></html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>領収書の印紙税 いくら？ 早見・計算ツール（5万円未満は非課税）</title>
+<meta name="description" content="領収書（売上代金の受取書）に必要な収入印紙の金額を、受取金額を入れるだけで判定。5万円未満は非課税、100万円以下は200円など。電子領収書の扱いも解説。無料・登録不要。">
+<link rel="canonical" href="https://kuroko-tmpl-lab.github.io/inshi-ryoshusho/">
+<meta property="og:type" content="website"><meta property="og:title" content="領収書の印紙税 いくら？ 早見・計算ツール（5万円未満は非課税）">
+<meta property="og:description" content="領収書（売上代金の受取書）に必要な収入印紙の金額を、受取金額を入れるだけで判定。5万円未満は非課税、100万円以下は200円など。電子領収書の扱いも解説。無料・登録不要。"><meta property="og:url" content="https://kuroko-tmpl-lab.github.io/inshi-ryoshusho/">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="../assets/style.css">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebSite", "name": "個人事業・副業の無料かんたん計算ツール", "url": "https://kuroko-tmpl-lab.github.io/"}, {"@context": "https://schema.org", "@type": "WebApplication", "name": "領収書の収入印紙 いくら？ 早見ツール", "url": "https://kuroko-tmpl-lab.github.io/inshi-ryoshusho/", "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "inLanguage": "ja", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "JPY"}, "description": "領収書（売上代金の受取書）に必要な収入印紙の金額を、受取金額を入れるだけで判定。5万円未満は非課税、100万円以下は200円など。電子領収書の扱いも解説。無料・登録不要。"}]</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "領収書の金額が5万円ちょうどのときは？", "acceptedAnswer": {"@type": "Answer", "text": "5万円「未満」が非課税なので、5万円ちょうどは200円の印紙が必要です。"}}, {"@type": "Question", "name": "領収書をメールで送る場合、印紙は必要ですか？", "acceptedAnswer": {"@type": "Answer", "text": "紙の文書ではなく電子データで交付する場合、印紙税の課税対象になりません。"}}, {"@type": "Question", "name": "印紙を貼り忘れたらどうなりますか？", "acceptedAnswer": {"@type": "Answer", "text": "納付しなかった場合、本来の印紙税額の3倍の過怠税がかかります（自主的に申し出た場合は1.1倍）。"}}, {"@type": "Question", "name": "印紙には消印が必要ですか？", "acceptedAnswer": {"@type": "Answer", "text": "貼った印紙と文書の彩紋にかけて、署名または押印（消印）をします。"}}]}</script>
+</head><body><header class="site"><div class="wrap"><a class="logo" href="../">個人事業・副業の無料かんたん計算ツール</a>
+<nav class="top"><a href="../gensen/">源泉徴収</a><a href="../shohizei/">消費税</a><a href="../aoiro-koujo/">青色控除</a><a href="../#tools">ツール一覧</a></nav></div></header><main><div class="wrap"><p class="small"><a href="../">トップ</a> › 領収書 印紙</p>
+<h1>領収書の収入印紙 いくら？ 早見ツール</h1><p class="lead">領収書の金額を入れると、貼る収入印紙の金額の目安を表示します（売上代金に係る受取書の場合）。</p>
+<div class="notice">この計算結果は<strong>目安</strong>です。税務上の判断を保証するものではありません。実際の申告・支払いは、国税庁の最新情報で確認するか、税務署・税理士にご相談ください。（最終更新: 2026-12-17）</div>
+<div class="card"><label for="amt">領収書の受取金額（円）</label><input id="amt" type="number" inputmode="numeric" min="0" step="1" value="120000">
+<p class="small">消費税額が区分記載されている場合は、税抜の金額を入れてください（区分記載された受取書は、税抜の金額で判定されます）。</p>
+<button id="go" type="button">判定する</button><div id="out" class="result" aria-live="polite"></div></div>
+<h2>あわせて使いたいツール</h2><div class="list"><a href="../shohizei/"><strong>消費税 税込税抜</strong><span>税込金額と税抜金額を相互に変換します。端数処理は切り捨て・四捨五入・切り上げから選べます。</span></a><a href="../gensen/"><strong>源泉徴収 計算</strong><span>原稿料・デザイン料・講演料などの報酬から差し引く源泉所得税（復興特別所得税込み）を計算します。</span></a></div>
+<div class="cta"><strong>収支の記録も、スプレッドシートで楽に。</strong><br>
+<span class="small">経費・売上・未入金を1つのファイルで管理できる「個人事業・副業向け 収支管理テンプレ」をBOOTHで販売予定です。</span><br>
+<a class="btn" href="https://kuroko-tmpl.booth.pm/" rel="noopener" target="_blank">BOOTHショップを見る</a></div>
+<h2>計算のしかた・ポイント</h2><p>商品や役務の代金を受け取ったときの領収書（売上代金に係る金銭の受取書）には、金額に応じた収入印紙が必要です。<strong>受取金額が5万円未満なら非課税</strong>で、5万円以上100万円以下は200円、100万円超200万円以下は400円…と金額に応じて上がります。</p>
+<p>消費税額が区分記載されている場合は、税抜の金額で判定します。<strong>電子データ（PDFなど）で渡す領収書には印紙税はかかりません</strong>（紙の文書が対象です）。</p>
+<p class="small">貸付金の返済など売上代金以外の受取書や、契約書・請負契約書などは税額表が異なります。当ツールは売上代金の受取書のみが対象です。</p>
+<h2>よくある質問</h2><h3>領収書の金額が5万円ちょうどのときは？</h3><p>5万円「未満」が非課税なので、5万円ちょうどは200円の印紙が必要です。</p><h3>領収書をメールで送る場合、印紙は必要ですか？</h3><p>紙の文書ではなく電子データで交付する場合、印紙税の課税対象になりません。</p><h3>印紙を貼り忘れたらどうなりますか？</h3><p>納付しなかった場合、本来の印紙税額の3倍の過怠税がかかります（自主的に申し出た場合は1.1倍）。</p><h3>印紙には消印が必要ですか？</h3><p>貼った印紙と文書の彩紋にかけて、署名または押印（消印）をします。</p>
+<h2>参考（公的情報）</h2><ul><li><a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/inshi/7105.htm" rel="noopener" target="_blank">国税庁 No.7105 金銭又は有価証券の受取書、領収書</a></li><li><a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/inshi/7141.htm" rel="noopener" target="_blank">国税庁 No.7141 印紙税額の一覧表（その2）</a></li></ul>
+<p class="small">最終更新: 2026-12-17。制度は改正されることがあります。最新の情報は必ず公的ページでご確認ください。</p>
+<h2>そのほかのツール</h2><div class="list"><a href="../keihi-anbun/"><strong>経費 按分</strong></a><a href="../aoiro-koujo/"><strong>青色申告 65万円</strong></a><a href="../fukugyo-20man/"><strong>副業 20万円</strong></a><a href="../genka-shokyaku/"><strong>減価償却 定額法</strong></a><a href="../tesuryo/"><strong>手数料 手取り</strong></a><a href="../hiwari/"><strong>日割り計算</strong></a><a href="../rieki-ritsu/"><strong>利益率 原価率</strong></a><a href="../jikyu/"><strong>実質時給</strong></a><a href="../mokuhyo-uriage/"><strong>目標 必要販売数</strong></a></div></div></main><footer><div class="wrap">
+<p>※当サイトの計算結果は目安であり、税務・法律上の助言ではありません。利用により生じた損害について責任を負いかねます。</p>
+<p><a href="../about/">運営者情報・免責事項</a> ／ <a href="../privacy/">プライバシーポリシー</a></p>
+<p>© 2026 個人事業・副業の無料かんたん計算ツール</p></div></footer><script src="../assets/calc.js"></script>
+<script>
+
+var $=function(i){return document.getElementById(i)};
+function run(){var a=parseInt($('amt').value,10);
+ if(isNaN(a)||a<0){$('out').innerHTML='金額を入力してください。';return;}
+ var t=Calc.inshi(a),h='<table><tr><td>受取金額</td><td>'+Calc.yen(a)+'</td></tr><tr><td class="big">収入印紙の目安</td><td class="big">'+(t===0?'不要（非課税）':Calc.yen(t))+'</td></tr></table>';
+ if(t===0)h+='<p class="small">受取金額が5万円未満の領収書は非課税です。</p>';
+ $('out').innerHTML=h;}
+$('go').onclick=run;$('amt').addEventListener('input',run);run();
+</script></body></html>

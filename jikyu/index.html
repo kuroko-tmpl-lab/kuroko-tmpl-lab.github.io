@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>実質時給 計算ツール（報酬・作業時間・経費・手数料から）</title>
+<meta name="description" content="案件の報酬、作業時間、経費、手数料率から実質時給を計算。フリーランス・副業の案件が割に合うかの目安に。無料・登録不要。">
+<link rel="canonical" href="https://kuroko-tmpl-lab.github.io/jikyu/">
+<meta property="og:type" content="website"><meta property="og:title" content="実質時給 計算ツール（報酬・作業時間・経費・手数料から）">
+<meta property="og:description" content="案件の報酬、作業時間、経費、手数料率から実質時給を計算。フリーランス・副業の案件が割に合うかの目安に。無料・登録不要。"><meta property="og:url" content="https://kuroko-tmpl-lab.github.io/jikyu/">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="../assets/style.css">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebSite", "name": "個人事業・副業の無料かんたん計算ツール", "url": "https://kuroko-tmpl-lab.github.io/"}, {"@context": "https://schema.org", "@type": "WebApplication", "name": "仕事の実質時給 かんたん計算", "url": "https://kuroko-tmpl-lab.github.io/jikyu/", "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "inLanguage": "ja", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "JPY"}, "description": "案件の報酬、作業時間、経費、手数料率から実質時給を計算。フリーランス・副業の案件が割に合うかの目安に。無料・登録不要。"}]</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "作業時間にはどこまで含めますか？", "acceptedAnswer": {"@type": "Answer", "text": "実際に作業した時間に加え、打ち合わせ・連絡・修正・納品作業の時間も含めると、実態に近い時給になります。"}}, {"@type": "Question", "name": "源泉徴収される場合は？", "acceptedAnswer": {"@type": "Answer", "text": "源泉徴収ツールで差引後の額を確認し、その額を報酬欄に入れると、手取りベースの時給を確認できます。"}}]}</script>
+</head><body><header class="site"><div class="wrap"><a class="logo" href="../">個人事業・副業の無料かんたん計算ツール</a>
+<nav class="top"><a href="../gensen/">源泉徴収</a><a href="../shohizei/">消費税</a><a href="../aoiro-koujo/">青色控除</a><a href="../#tools">ツール一覧</a></nav></div></header><main><div class="wrap"><p class="small"><a href="../">トップ</a> › 実質時給</p>
+<h1>仕事の実質時給 かんたん計算</h1><p class="lead">報酬と作業時間から、経費・手数料を引いた実質時給を計算します。</p>
+<div class="notice">この計算結果は<strong>目安</strong>です。税務上の判断を保証するものではありません。実際の申告・支払いは、国税庁の最新情報で確認するか、税務署・税理士にご相談ください。（最終更新: 2026-12-17）</div>
+<div class="card"><div class="row"><div><label for="rw">報酬（円）</label><input id="rw" type="number" inputmode="numeric" min="0" value="20000"></div>
+<div><label for="hr">作業時間（時間）</label><input id="hr" type="number" step="0.5" min="0" value="8"></div></div>
+<div class="row"><div><label for="ex">かかった経費（円）</label><input id="ex" type="number" min="0" value="0"></div>
+<div><label for="fr">手数料率（%）</label><input id="fr" type="number" step="0.1" min="0" max="99" value="0"></div></div>
+<button id="go" type="button">計算する</button><div id="out" class="result" aria-live="polite"></div></div>
+<h2>あわせて使いたいツール</h2><div class="list"><a href="../gensen/"><strong>源泉徴収 計算</strong><span>原稿料・デザイン料・講演料などの報酬から差し引く源泉所得税（復興特別所得税込み）を計算します。</span></a><a href="../tesuryo/"><strong>手数料 手取り</strong><span>手数料率と固定手数料を入れて、手元に残る額を計算します。希望額から必要な販売価格も逆算できます。</span></a><a href="../mokuhyo-uriage/"><strong>目標 必要販売数</strong><span>目標利益から、必要な販売数と売上の目安を計算します。</span></a></div>
+<div class="cta"><strong>収支の記録も、スプレッドシートで楽に。</strong><br>
+<span class="small">経費・売上・未入金を1つのファイルで管理できる「個人事業・副業向け 収支管理テンプレ」をBOOTHで販売予定です。</span><br>
+<a class="btn" href="https://kuroko-tmpl.booth.pm/" rel="noopener" target="_blank">BOOTHショップを見る</a></div>
+<h2>計算のしかた・ポイント</h2><p>案件の報酬を作業時間で割った「実質時給」で、仕事の割に合うかを確かめられます。<code>(報酬 − 手数料 − 経費) ÷ 作業時間</code> で計算します。見積もり、打ち合わせ、修正対応の時間も含めると、より実態に近くなります。</p>
+<p>当ツールの結果には、所得税・住民税・社会保険料は含まれません。実際に使えるお金を知りたい場合は、これらを別途考慮してください。</p>
+<h2>よくある質問</h2><h3>作業時間にはどこまで含めますか？</h3><p>実際に作業した時間に加え、打ち合わせ・連絡・修正・納品作業の時間も含めると、実態に近い時給になります。</p><h3>源泉徴収される場合は？</h3><p>源泉徴収ツールで差引後の額を確認し、その額を報酬欄に入れると、手取りベースの時給を確認できます。</p>
+<h2>参考（公的情報）</h2><ul><li><a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/gensen/2795.htm" rel="noopener" target="_blank">国税庁 No.2795 原稿料や講演料等を支払ったとき</a></li></ul>
+<p class="small">最終更新: 2026-12-17。制度は改正されることがあります。最新の情報は必ず公的ページでご確認ください。</p>
+<h2>そのほかのツール</h2><div class="list"><a href="../shohizei/"><strong>消費税 税込税抜</strong></a><a href="../keihi-anbun/"><strong>経費 按分</strong></a><a href="../aoiro-koujo/"><strong>青色申告 65万円</strong></a><a href="../fukugyo-20man/"><strong>副業 20万円</strong></a><a href="../inshi-ryoshusho/"><strong>領収書 印紙</strong></a><a href="../genka-shokyaku/"><strong>減価償却 定額法</strong></a><a href="../hiwari/"><strong>日割り計算</strong></a><a href="../rieki-ritsu/"><strong>利益率 原価率</strong></a></div></div></main><footer><div class="wrap">
+<p>※当サイトの計算結果は目安であり、税務・法律上の助言ではありません。利用により生じた損害について責任を負いかねます。</p>
+<p><a href="../about/">運営者情報・免責事項</a> ／ <a href="../privacy/">プライバシーポリシー</a></p>
+<p>© 2026 個人事業・副業の無料かんたん計算ツール</p></div></footer><script src="../assets/calc.js"></script>
+<script>
+var $=function(i){return document.getElementById(i)};
+
+function run(){var rw=parseInt($('rw').value,10)||0,hr=parseFloat($('hr').value)||0,ex=parseInt($('ex').value,10)||0,fr=(parseFloat($('fr').value)||0)/100,y=Calc.yen;
+ if(rw<=0||hr<=0){$('out').innerHTML='報酬と作業時間を入力してください。';return;}
+ var d=Calc.jikyu(rw,hr,ex,fr);
+ $('out').innerHTML='<table><tr><td>手数料</td><td>'+y(d.fee)+'</td></tr><tr><td>手元に残る額（経費控除後）</td><td>'+y(d.net)+'</td></tr><tr><td class="big">実質時給</td><td class="big">'+y(d.hourly)+'</td></tr></table><p class="small">源泉徴収・税金・社会保険料は含んでいません。</p>';}
+$('go').onclick=run;['rw','hr','ex','fr'].forEach(function(i){$(i).addEventListener('input',run)});run();
+</script></body></html>

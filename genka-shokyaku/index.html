@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>減価償却 計算ツール（定額法・耐用年数・月割・事業割合）</title>
+<meta name="description" content="パソコンなど固定資産の減価償却費を定額法で計算。取得価額・耐用年数・使い始めた月・事業割合を入れると、年ごとの経費額の一覧を表示。無料・登録不要。">
+<link rel="canonical" href="https://kuroko-tmpl-lab.github.io/genka-shokyaku/">
+<meta property="og:type" content="website"><meta property="og:title" content="減価償却 計算ツール（定額法・耐用年数・月割・事業割合）">
+<meta property="og:description" content="パソコンなど固定資産の減価償却費を定額法で計算。取得価額・耐用年数・使い始めた月・事業割合を入れると、年ごとの経費額の一覧を表示。無料・登録不要。"><meta property="og:url" content="https://kuroko-tmpl-lab.github.io/genka-shokyaku/">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="../assets/style.css">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebSite", "name": "個人事業・副業の無料かんたん計算ツール", "url": "https://kuroko-tmpl-lab.github.io/"}, {"@context": "https://schema.org", "@type": "WebApplication", "name": "減価償却 かんたん計算（定額法）", "url": "https://kuroko-tmpl-lab.github.io/genka-shokyaku/", "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "inLanguage": "ja", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "JPY"}, "description": "パソコンなど固定資産の減価償却費を定額法で計算。取得価額・耐用年数・使い始めた月・事業割合を入れると、年ごとの経費額の一覧を表示。無料・登録不要。"}]</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "償却率はどう決まりますか？", "acceptedAnswer": {"@type": "Answer", "text": "耐用年数ごとに法令（耐用年数省令の別表）で決まっています。定額法では、おおむね1÷耐用年数を小数第3位まで切り上げた値です（例: 耐用年数4年は0.250、6年は0.167）。"}}, {"@type": "Question", "name": "中古資産の耐用年数は？", "acceptedAnswer": {"@type": "Answer", "text": "中古の場合は、一定の方法で見積もった耐用年数を使います。詳細は国税庁の案内を確認してください。"}}, {"@type": "Question", "name": "少額の資産はどう扱いますか？", "acceptedAnswer": {"@type": "Answer", "text": "取得価額が10万円未満の資産は、全額をその年の経費にできます。青色申告者向けの30万円未満の特例などは期限・上限があり改正されるため、国税庁で最新を確認してください。"}}]}</script>
+</head><body><header class="site"><div class="wrap"><a class="logo" href="../">個人事業・副業の無料かんたん計算ツール</a>
+<nav class="top"><a href="../gensen/">源泉徴収</a><a href="../shohizei/">消費税</a><a href="../aoiro-koujo/">青色控除</a><a href="../#tools">ツール一覧</a></nav></div></header><main><div class="wrap"><p class="small"><a href="../">トップ</a> › 減価償却 定額法</p>
+<h1>減価償却 かんたん計算（定額法）</h1><p class="lead">取得価額・耐用年数・使い始めた月を入れると、定額法での年ごとの減価償却費を一覧にします。</p>
+<div class="notice">この計算結果は<strong>目安</strong>です。税務上の判断を保証するものではありません。実際の申告・支払いは、国税庁の最新情報で確認するか、税務署・税理士にご相談ください。（最終更新: 2026-12-17）</div>
+<div class="card"><div class="row"><div><label for="cost">取得価額（円）</label><input id="cost" type="number" inputmode="numeric" min="0" value="300000"></div>
+<div><label for="life">耐用年数（年）</label><input id="life" type="number" inputmode="numeric" min="2" max="100" value="4"></div></div>
+<div class="row"><div><label for="mon">初年度に事業で使った月数（1〜12）</label><input id="mon" type="number" min="1" max="12" value="10"></div>
+<div><label for="rt">事業で使う割合（%）</label><input id="rt" type="number" min="0" max="100" value="100"></div></div>
+<p class="small">耐用年数は資産の種類ごとに法令で決まっています。国税庁の耐用年数表で確認してください。</p>
+<button id="go" type="button">計算する</button><div id="out" class="result" aria-live="polite"></div></div>
+<h2>あわせて使いたいツール</h2><div class="list"><a href="../keihi-anbun/"><strong>経費 按分</strong><span>自宅の家賃や通信費など、事業とプライベートで共用している費用の「事業分」を計算します。</span></a><a href="../aoiro-koujo/"><strong>青色申告 65万円</strong><span>いくつかの質問に答えるだけで、青色申告特別控除の目安額と、おおまかな節税額の目安を表示します。</span></a></div>
+<div class="cta"><strong>収支の記録も、スプレッドシートで楽に。</strong><br>
+<span class="small">経費・売上・未入金を1つのファイルで管理できる「個人事業・副業向け 収支管理テンプレ」をBOOTHで販売予定です。</span><br>
+<a class="btn" href="https://kuroko-tmpl.booth.pm/" rel="noopener" target="_blank">BOOTHショップを見る</a></div>
+<h2>計算のしかた・ポイント</h2><p>パソコンや機械など、長く使う資産は購入した年に全額を経費にせず、耐用年数にわたって少しずつ経費にします。これが減価償却です。個人事業主の標準的な方法は<strong>定額法</strong>で、<code>取得価額 × 償却率</code> を毎年計上します。</p>
+<p>年の途中で使い始めた場合、初年度は<code>取得価額 × 償却率 × 使用月数 ÷ 12</code>の月割です。最終年は、帳簿価額が1円（備忘価額）になるまで償却します。事業とプライベートの両方で使う場合は、事業で使う割合を掛けた額が経費になります。</p>
+<p class="small">取得価額が少額の資産は、全額をその年の経費にできる制度があります（要件・金額は改正があるため国税庁で確認してください）。当ツールは定額法のみで、定率法・特例は対象外です。</p>
+<h2>よくある質問</h2><h3>償却率はどう決まりますか？</h3><p>耐用年数ごとに法令（耐用年数省令の別表）で決まっています。定額法では、おおむね1÷耐用年数を小数第3位まで切り上げた値です（例: 耐用年数4年は0.250、6年は0.167）。</p><h3>中古資産の耐用年数は？</h3><p>中古の場合は、一定の方法で見積もった耐用年数を使います。詳細は国税庁の案内を確認してください。</p><h3>少額の資産はどう扱いますか？</h3><p>取得価額が10万円未満の資産は、全額をその年の経費にできます。青色申告者向けの30万円未満の特例などは期限・上限があり改正されるため、国税庁で最新を確認してください。</p>
+<h2>参考（公的情報）</h2><ul><li><a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/2106.htm" rel="noopener" target="_blank">国税庁 No.2106 定額法と定率法による減価償却</a></li></ul>
+<p class="small">最終更新: 2026-12-17。制度は改正されることがあります。最新の情報は必ず公的ページでご確認ください。</p>
+<h2>そのほかのツール</h2><div class="list"><a href="../gensen/"><strong>源泉徴収 計算</strong></a><a href="../shohizei/"><strong>消費税 税込税抜</strong></a><a href="../fukugyo-20man/"><strong>副業 20万円</strong></a><a href="../inshi-ryoshusho/"><strong>領収書 印紙</strong></a><a href="../tesuryo/"><strong>手数料 手取り</strong></a><a href="../hiwari/"><strong>日割り計算</strong></a><a href="../rieki-ritsu/"><strong>利益率 原価率</strong></a><a href="../jikyu/"><strong>実質時給</strong></a><a href="../mokuhyo-uriage/"><strong>目標 必要販売数</strong></a></div></div></main><footer><div class="wrap">
+<p>※当サイトの計算結果は目安であり、税務・法律上の助言ではありません。利用により生じた損害について責任を負いかねます。</p>
+<p><a href="../about/">運営者情報・免責事項</a> ／ <a href="../privacy/">プライバシーポリシー</a></p>
+<p>© 2026 個人事業・副業の無料かんたん計算ツール</p></div></footer><script src="../assets/calc.js"></script>
+<script>
+
+var $=function(i){return document.getElementById(i)};
+function run(){var c=parseInt($('cost').value,10)||0,l=parseInt($('life').value,10)||0;
+ if(c<=1||l<2){$('out').innerHTML='取得価額と耐用年数（2年以上）を入力してください。';return;}
+ var d=Calc.depreciation(c,l,parseInt($('mon').value,10)||12,parseFloat($('rt').value)),y=Calc.yen;
+ var h='<p>償却率（定額法）: <strong>'+d.rate.toFixed(3)+'</strong></p><table><tr><td>年目</td><td>償却費 ／ 経費算入額 ／ 年末残高</td></tr>';
+ d.rows.forEach(function(r){h+='<tr><td>'+r.year+'年目</td><td>'+y(r.dep)+' ／ '+y(r.expense)+' ／ '+y(r.book)+'</td></tr>';});
+ $('out').innerHTML=h+'</table><p class="small">最終年は、帳簿価額が1円（備忘価額）になるまでの額です。</p>';}
+$('go').onclick=run;['cost','life','mon','rt'].forEach(function(i){$(i).addEventListener('input',run)});run();
+</script></body></html>
