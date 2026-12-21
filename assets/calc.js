@@ -179,6 +179,81 @@
     return { per: per, units: Math.ceil((target + fixedCost) / per) };
   };
 
+
+  /* ---- 追加ツール用 ---- */
+  var BR = [[1950000, 0.05, 0], [3300000, 0.10, 97500], [6950000, 0.20, 427500], [9000000, 0.23, 636000],
+            [18000000, 0.33, 1536000], [40000000, 0.40, 2796000], [Infinity, 0.45, 4796000]];
+  /** 所得税の速算表。taxable=課税所得（円）。復興特別所得税(2.1%)込み。 */
+  Calc.shotokuzei = function (taxable) {
+    var t = Math.floor(Math.max(0, taxable) / 1000) * 1000, i = 0;
+    while (t > BR[i][0]) i++;
+    var base = Math.max(0, Math.floor(t * BR[i][1] - BR[i][2]));
+    var fukko = Math.floor(base * 0.021);
+    return { taxable: t, rate: BR[i][1], base: base, fukko: fukko, total: base + fukko, totalFloor100: Math.floor((base + fukko) / 100) * 100 };
+  };
+  Calc.taxRate = function (taxable) { return Calc.shotokuzei(taxable).rate; };
+
+  /** 住民税の目安（調整控除前）。所得割10% + 均等割5,000円 */
+  Calc.juminzei = function (taxable, kintou) {
+    var t = Math.floor(Math.max(0, taxable) / 1000) * 1000;
+    var shotoku = Math.floor(t * 0.10);
+    return { shotokuwari: shotoku, kintou: kintou, total: shotoku + kintou };
+  };
+
+  /** ふるさと納税の控除上限額の目安 = 住民税所得割額×20% ÷ (90% − 所得税率×1.021) + 2,000円 */
+  Calc.furusato = function (shotokuwari, rate) {
+    var den = 0.9 - rate * 1.021;
+    if (!(shotokuwari > 0) || den <= 0) return 0;
+    return Math.floor(shotokuwari * 0.2 / den) + 2000;
+  };
+
+  var MINASHI = { 1: 0.9, 2: 0.8, 3: 0.7, 4: 0.6, 5: 0.5, 6: 0.4 };
+  /** 消費税の納付額の比較（税率10%ベースの目安）。sales,purchase=税抜の課税売上・課税仕入 */
+  Calc.kani = function (sales, purchase, kind) {
+    var st = Math.floor(sales * 0.10), pt = Math.floor(purchase * 0.10);
+    var honsoku = Math.max(0, st - pt);
+    var kaniV = Math.max(0, st - Math.floor(st * MINASHI[kind]));
+    return { salesTax: st, purchaseTax: pt, honsoku: honsoku, kani: kaniV, tokurei2: Math.floor(st * 0.2), tokurei3: Math.floor(st * 0.3), minashi: MINASHI[kind] };
+  };
+
+  /** 免税事業者等からの課税仕入れの経過措置。incl=税込仕入額, rate=税率, ratio=控除割合 */
+  Calc.keikasochi = function (incl, rate, ratio) {
+    var tax = Math.floor(incl * rate / (1 + rate));
+    return { tax: tax, deduct: Math.floor(tax * ratio), lost: tax - Math.floor(tax * ratio) };
+  };
+
+  /** 小規模企業共済の節税額の目安 */
+  Calc.kyosai = function (monthly, rate) {
+    var yearly = monthly * 12, eff = rate * 1.021 + 0.10;
+    return { yearly: yearly, saving: Math.floor(yearly * eff), eff: eff };
+  };
+
+  /** 予定納税の目安。base=予定納税基準額（前年分の申告納税額の目安） */
+  Calc.yotei = function (base) {
+    if (base < 150000) return { needed: false, each: 0 };
+    return { needed: true, each: Math.floor(base / 3 / 100) * 100 };
+  };
+
+  /** 損益分岐点。fixed=固定費、price=単価、varCost=1個あたり変動費、target=目標利益 */
+  Calc.bep = function (fixed, price, varCost, target) {
+    var per = price - varCost;
+    if (!(per > 0)) return null;
+    var u0 = Math.ceil(fixed / per), u1 = Math.ceil((fixed + target) / per);
+    return { per: per, units: u0, sales: u0 * price, unitsTarget: u1, salesTarget: u1 * price, salesBep: Math.ceil(fixed / (per / price)) };
+  };
+
+  /** 給与所得控除（令和7年分以後の所得税）と給与所得 */
+  Calc.kyuyo = function (income) {
+    var r = Math.floor(Math.max(0, income)), d;
+    if (r <= 1900000) d = 650000;
+    else if (r <= 3600000) d = Math.floor(r * 0.3) + 80000;
+    else if (r <= 6600000) d = Math.floor(r * 0.2) + 440000;
+    else if (r <= 8500000) d = Math.floor(r * 0.1) + 1100000;
+    else d = 1950000;
+    d = Math.min(d, r);
+    return { deduction: d, income: r - d };
+  };
+
   Calc.yen = function (n) {
     return Math.round(n).toString().replace(/\B(?=(\d{3})+(?!\d))/g, ',') + '円';
   };

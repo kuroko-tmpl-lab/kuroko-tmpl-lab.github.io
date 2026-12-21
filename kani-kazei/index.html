@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>消費税 簡易課税と本則課税の比較ツール（2割・3割特例の目安つき）</title>
+<meta name="description" content="課税売上と課税仕入から、本則課税・簡易課税（みなし仕入率）・2割特例・3割特例の納付額の目安を比較。インボイス登録を検討する個人事業主向け。無料・登録不要。">
+<link rel="canonical" href="https://kuroko-tmpl-lab.github.io/kani-kazei/">
+<meta property="og:type" content="website"><meta property="og:title" content="消費税 簡易課税と本則課税の比較ツール（2割・3割特例の目安つき）">
+<meta property="og:description" content="課税売上と課税仕入から、本則課税・簡易課税（みなし仕入率）・2割特例・3割特例の納付額の目安を比較。インボイス登録を検討する個人事業主向け。無料・登録不要。"><meta property="og:url" content="https://kuroko-tmpl-lab.github.io/kani-kazei/">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="../assets/style.css">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebSite", "name": "個人事業・副業の無料かんたん計算ツール", "url": "https://kuroko-tmpl-lab.github.io/"}, {"@context": "https://schema.org", "@type": "WebApplication", "name": "消費税の納付額 比較（本則・簡易課税・特例）", "url": "https://kuroko-tmpl-lab.github.io/kani-kazei/", "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "inLanguage": "ja", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "JPY"}, "description": "課税売上と課税仕入から、本則課税・簡易課税（みなし仕入率）・2割特例・3割特例の納付額の目安を比較。インボイス登録を検討する個人事業主向け。無料・登録不要。"}]</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "簡易課税はいつ届け出ますか？", "acceptedAnswer": {"@type": "Answer", "text": "適用を受けたい課税期間の初日の前日まで（個人は原則その年の前年末まで）に「消費税簡易課税制度選択届出書」を提出します。登録の年など、例外もあります。"}}, {"@type": "Question", "name": "2割特例とどちらが有利ですか？", "acceptedAnswer": {"@type": "Answer", "text": "売上税額の2割（令和8年分まで）と、簡易課税のみなし仕入率で計算した額を比べます。第5種（50%）なら売上税額の5割、第6種（40%）なら6割が納付額で、2割特例が有利になる場面が多いですが、条件があります。"}}, {"@type": "Question", "name": "計算結果は申告に使えますか？", "acceptedAnswer": {"@type": "Answer", "text": "いいえ。あくまで目安です。実際の申告では、取引ごとの税率・区分・端数処理などを正しく反映する必要があります。"}}]}</script>
+</head><body><header class="site"><div class="wrap"><a class="logo" href="../">個人事業・副業の無料かんたん計算ツール</a>
+<nav class="top"><a href="../gensen/">源泉徴収</a><a href="../shohizei/">消費税</a><a href="../aoiro-koujo/">青色控除</a><a href="../guide/">解説記事</a><a href="../#tools">ツール一覧</a></nav></div></header><main><div class="wrap"><p class="small"><a href="../">トップ</a> › 簡易課税 比較</p>
+<h1>消費税の納付額 比較（本則・簡易課税・特例）</h1><p class="lead">消費税の納付額を、本則課税と簡易課税などで比べる目安ツールです。</p>
+<div class="notice">この計算結果は<strong>目安</strong>です。税務上の判断を保証するものではありません。実際の申告・支払いは、国税庁の最新情報で確認するか、税務署・税理士にご相談ください。（最終更新: 2026-12-21）</div>
+<div class="card"><div class="row"><div><label for="sa">課税売上（税抜・年額、円）</label><input id="sa" type="number" inputmode="numeric" min="0" value="5000000"></div>
+<div><label for="pu">課税仕入（税抜・年額、円）</label><input id="pu" type="number" inputmode="numeric" min="0" value="1000000"></div></div>
+<label for="kd">簡易課税の事業区分</label><select id="kd"><option value="1">第1種（卸売業）90%</option><option value="2">第2種（小売業など）80%</option><option value="3">第3種（製造業・建設業など）70%</option><option value="4">第4種（その他）60%</option><option value="5" selected>第5種（サービス業・運輸通信業など）50%</option><option value="6">第6種（不動産業）40%</option></select>
+<p class="small">売上・仕入ともに税率10%の取引として計算します（軽減税率8%は考慮していません）。仕入には、経費のうち消費税がかかるもの（課税仕入）だけを入れてください。</p><button id="go" type="button">計算する</button><div id="out" class="result" aria-live="polite"></div></div>
+<h2>あわせて使いたいツール</h2><div class="list"><a href="../invoice-keikasochi/"><strong>インボイス経過措置</strong><span>登録のない事業者への支払いで、控除できる消費税額の目安を計算します。</span></a><a href="../menzei-hantei/"><strong>免税事業者 判定</strong><span>1,000万円の判定の目安をチェックします。</span></a><a href="../shohizei/"><strong>消費税 税込税抜</strong><span>税込金額と税抜金額を相互に変換します。端数処理は切り捨て・四捨五入・切り上げから選べます。</span></a></div>
+<div class="cta"><strong>記録・書類づくりをもっと楽に</strong><br><span class="small">請求書づくりの手間を減らしたい方向けのExcelテンプレートです（インボイス記載欄・消費税計算つき）。</span><br><a class="btn" href="https://kuroko-tmpl.booth.pm/items/9421119" rel="noopener" target="_blank">見積書・請求書・納品書テンプレート（BOOTH）</a></div>
+<h2>計算のしかた・ポイント</h2><p><strong>本則課税</strong>は <code>売上にかかる消費税 − 仕入・経費にかかる消費税</code> を納めます。<strong>簡易課税</strong>は、仕入にかかる消費税を実額ではなく、事業区分ごとの「みなし仕入率」で計算する制度です（<code>売上税額 ×（1 − みなし仕入率）</code>）。基準期間（個人は前々年）の課税売上高が5,000万円以下で、事前に届出をした事業者が使えます。</p>
+<table class="ref"><tr><th>事業区分</th><th>みなし仕入率</th></tr><tr><td>第1種（卸売業）</td><td>90%</td></tr><tr><td>第2種（小売業など）</td><td>80%</td></tr><tr><td>第3種（製造業・建設業など）</td><td>70%</td></tr><tr><td>第4種（その他）</td><td>60%</td></tr><tr><td>第5種（運輸通信業・金融保険業・サービス業）</td><td>50%</td></tr><tr><td>第6種（不動産業）</td><td>40%</td></tr></table>
+<p><strong>2割特例</strong>は、免税事業者がインボイス発行事業者の登録で課税事業者になった場合に、納付税額を売上税額の2割にできる特例で、<strong>令和8年分の確定申告まで</strong>の適用です。令和8年度税制改正で、個人事業者向けに<strong>3割特例</strong>（令和9年分・令和10年分、納付税額が売上税額の3割、基準期間の課税売上高1,000万円以下などの条件あり）が設けられました。条件や手続は、国税庁の特設ページで必ず確認してください。</p>
+<p class="small">簡易課税は、仕入・経費が少ないサービス業などで有利になりやすい傾向がありますが、設備投資が大きい年などは本則の方が有利になることがあります。</p>
+<h2>よくある質問</h2><h3>簡易課税はいつ届け出ますか？</h3><p>適用を受けたい課税期間の初日の前日まで（個人は原則その年の前年末まで）に「消費税簡易課税制度選択届出書」を提出します。登録の年など、例外もあります。</p><h3>2割特例とどちらが有利ですか？</h3><p>売上税額の2割（令和8年分まで）と、簡易課税のみなし仕入率で計算した額を比べます。第5種（50%）なら売上税額の5割、第6種（40%）なら6割が納付額で、2割特例が有利になる場面が多いですが、条件があります。</p><h3>計算結果は申告に使えますか？</h3><p>いいえ。あくまで目安です。実際の申告では、取引ごとの税率・区分・端数処理などを正しく反映する必要があります。</p>
+<h2>参考（公的情報）</h2><ul><li><a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6505.htm" rel="noopener" target="_blank">国税庁 No.6505 簡易課税制度</a></li><li><a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6509.htm" rel="noopener" target="_blank">国税庁 No.6509 簡易課税制度の事業区分</a></li><li><a href="https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/invoice_2tokurei.htm" rel="noopener" target="_blank">国税庁 ２割特例 特設ページ</a></li><li><a href="https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/invoice-review/index.htm" rel="noopener" target="_blank">国税庁 令和8年度税制改正特集（インボイス制度）</a></li></ul>
+<p class="small">最終更新: 2026-12-21。制度は改正されることがあります。最新の情報は必ず公的ページでご確認ください。</p>
+<h2>そのほかのツール</h2><div class="list"><a href="../gensen/"><strong>源泉徴収 計算</strong></a><a href="../keihi-anbun/"><strong>経費 按分</strong></a><a href="../aoiro-koujo/"><strong>青色申告 65万円</strong></a><a href="../fukugyo-20man/"><strong>副業 20万円</strong></a><a href="../inshi-ryoshusho/"><strong>領収書 印紙</strong></a><a href="../genka-shokyaku/"><strong>減価償却 定額法</strong></a><a href="../tesuryo/"><strong>手数料 手取り</strong></a><a href="../hiwari/"><strong>日割り計算</strong></a><a href="../rieki-ritsu/"><strong>利益率 原価率</strong></a><a href="../jikyu/"><strong>実質時給</strong></a><a href="../mokuhyo-uriage/"><strong>目標 必要販売数</strong></a><a href="../shotokuzei/"><strong>所得税 速算表</strong></a><a href="../juminzei/"><strong>住民税の目安</strong></a><a href="../furusato/"><strong>ふるさと納税 上限</strong></a><a href="../shokibo-kyosai/"><strong>小規模企業共済 節税</strong></a><a href="../yotei-nozei/"><strong>予定納税</strong></a><a href="../sonekibunki/"><strong>損益分岐点</strong></a><a href="../kyuyo-shotoku/"><strong>給与所得控除</strong></a></div></div></main><footer><div class="wrap">
+<p>※当サイトの計算結果は目安であり、税務・法律上の助言ではありません。利用により生じた損害について責任を負いかねます。</p>
+<p><a href="../about/">運営者情報・免責事項</a> ／ <a href="../privacy/">プライバシーポリシー</a></p>
+<p>© 2026 個人事業・副業の無料かんたん計算ツール</p></div></footer><script src="../assets/calc.js"></script>
+<script>
+var $=function(i){return document.getElementById(i)};
+
+function run(){var s=parseInt($('sa').value,10)||0,p=parseInt($('pu').value,10)||0,k=parseInt($('kd').value,10),y=Calc.yen;
+ if(s<=0){$('out').innerHTML='課税売上を入力してください。';return;}
+ var d=Calc.kani(s,p,k);
+ $('out').innerHTML='<table><tr><td>売上にかかる消費税</td><td>'+y(d.salesTax)+'</td></tr><tr><td>仕入にかかる消費税</td><td>'+y(d.purchaseTax)+'</td></tr><tr><td class="big">本則課税の納付額</td><td class="big">'+y(d.honsoku)+'</td></tr><tr><td class="big">簡易課税の納付額（みなし仕入率'+Math.round(d.minashi*100)+'%）</td><td class="big">'+y(d.kani)+'</td></tr><tr><td>参考: 2割特例（令和8年分まで）</td><td>'+y(d.tokurei2)+'</td></tr><tr><td>参考: 3割特例（令和9・10年分、個人のみ）</td><td>'+y(d.tokurei3)+'</td></tr></table><p class="small">2割特例・3割特例は、適用できる条件があります（下の解説をご確認ください）。納付額が少ない方が有利ですが、簡易課税は2年間継続が必要など、届出の条件もあります。</p>';}
+$('go').onclick=run;['sa','pu','kd'].forEach(function(i){$(i).addEventListener('input',run)});run();
+</script></body></html>

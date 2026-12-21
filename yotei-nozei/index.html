@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>予定納税 計算ツール（15万円以上で必要・7月と11月の額）</title>
+<meta name="description" content="前年の申告納税額から、予定納税が必要か、7月・11月に納める額の目安を計算。個人事業主・フリーランスの資金繰りに。無料・登録不要。">
+<link rel="canonical" href="https://kuroko-tmpl-lab.github.io/yotei-nozei/">
+<meta property="og:type" content="website"><meta property="og:title" content="予定納税 計算ツール（15万円以上で必要・7月と11月の額）">
+<meta property="og:description" content="前年の申告納税額から、予定納税が必要か、7月・11月に納める額の目安を計算。個人事業主・フリーランスの資金繰りに。無料・登録不要。"><meta property="og:url" content="https://kuroko-tmpl-lab.github.io/yotei-nozei/">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="../assets/style.css">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebSite", "name": "個人事業・副業の無料かんたん計算ツール", "url": "https://kuroko-tmpl-lab.github.io/"}, {"@context": "https://schema.org", "@type": "WebApplication", "name": "予定納税の額 目安", "url": "https://kuroko-tmpl-lab.github.io/yotei-nozei/", "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "inLanguage": "ja", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "JPY"}, "description": "前年の申告納税額から、予定納税が必要か、7月・11月に納める額の目安を計算。個人事業主・フリーランスの資金繰りに。無料・登録不要。"}]</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "予定納税をしないとどうなりますか？", "acceptedAnswer": {"@type": "Answer", "text": "納期限を過ぎると延滞税がかかる場合があります。通知書の納期限までに納めてください。"}}, {"@type": "Question", "name": "開業して間もない場合は？", "acceptedAnswer": {"@type": "Answer", "text": "予定納税は前年の納税額が基準なので、開業1年目は原則ありません。2年目に所得が増えて前年の納税額が15万円以上になると対象になります。"}}, {"@type": "Question", "name": "消費税にも予定納税のようなものがありますか？", "acceptedAnswer": {"@type": "Answer", "text": "消費税には「中間申告」があります。前年の納付額に応じて、中間申告と納付が必要になる場合があります。"}}]}</script>
+</head><body><header class="site"><div class="wrap"><a class="logo" href="../">個人事業・副業の無料かんたん計算ツール</a>
+<nav class="top"><a href="../gensen/">源泉徴収</a><a href="../shohizei/">消費税</a><a href="../aoiro-koujo/">青色控除</a><a href="../guide/">解説記事</a><a href="../#tools">ツール一覧</a></nav></div></header><main><div class="wrap"><p class="small"><a href="../">トップ</a> › 予定納税</p>
+<h1>予定納税の額 目安</h1><p class="lead">予定納税の対象か、1回あたりの金額はいくらかを目安として計算します。</p>
+<div class="notice">この計算結果は<strong>目安</strong>です。税務上の判断を保証するものではありません。実際の申告・支払いは、国税庁の最新情報で確認するか、税務署・税理士にご相談ください。（最終更新: 2026-12-21）</div>
+<div class="card"><label for="b">前年分の予定納税基準額（円）</label><input id="b" type="number" inputmode="numeric" min="0" value="300000">
+<p class="small">予定納税基準額は、前年分の確定申告で計算した所得税の納付額（申告納税額）が目安です。正確な額は、6月ごろ税務署から届く通知書で確認できます。</p><button id="go" type="button">計算する</button><div id="out" class="result" aria-live="polite"></div></div>
+<h2>あわせて使いたいツール</h2><div class="list"><a href="../shotokuzei/"><strong>所得税 速算表</strong><span>課税所得金額を入れると、所得税と復興特別所得税の合計額、適用される税率を表示します。</span></a><a href="../juminzei/"><strong>住民税の目安</strong><span>課税所得から、住民税の所得割と均等割の目安を計算します（調整控除前の概算）。</span></a><a href="../aoiro-koujo/"><strong>青色申告 65万円</strong><span>いくつかの質問に答えるだけで、青色申告特別控除の目安額と、おおまかな節税額の目安を表示します。</span></a></div>
+<div class="cta"><strong>記録・書類づくりをもっと楽に</strong><br><span class="small">経費・売上を1つのファイルで記録したい方向けのExcel/スプレッドシートテンプレートです。</span><br><a class="btn" href="https://kuroko-tmpl.booth.pm/items/9421059" rel="noopener" target="_blank">副業・個人事業の収支管理テンプレート（BOOTH）</a></div>
+<h2>計算のしかた・ポイント</h2><p>予定納税は、前年の申告納税額（予定納税基準額）が<strong>15万円以上</strong>の人が、本年分の所得税の一部を前払いする制度です。基準額の3分の1ずつを、<strong>7月</strong>と<strong>11月</strong>の2回に納めます。残りは翌年の確定申告で精算します。</p>
+<p>税務署から、6月中旬ごろに「予定納税額の通知書」が届きます。通知を待たずにおおよその資金繰りを見たいときに、このツールを使ってください。</p>
+<p class="small">本年の所得が前年より大きく減りそうな場合は、7月15日までなどの期限内に「予定納税額の減額申請書」を出すことで、減額できる場合があります。詳しくは国税庁の案内をご確認ください。</p>
+<h2>よくある質問</h2><h3>予定納税をしないとどうなりますか？</h3><p>納期限を過ぎると延滞税がかかる場合があります。通知書の納期限までに納めてください。</p><h3>開業して間もない場合は？</h3><p>予定納税は前年の納税額が基準なので、開業1年目は原則ありません。2年目に所得が増えて前年の納税額が15万円以上になると対象になります。</p><h3>消費税にも予定納税のようなものがありますか？</h3><p>消費税には「中間申告」があります。前年の納付額に応じて、中間申告と納付が必要になる場合があります。</p>
+<h2>参考（公的情報）</h2><ul><li><a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/2040.htm" rel="noopener" target="_blank">国税庁 No.2040 予定納税</a></li></ul>
+<p class="small">最終更新: 2026-12-21。制度は改正されることがあります。最新の情報は必ず公的ページでご確認ください。</p>
+<h2>そのほかのツール</h2><div class="list"><a href="../gensen/"><strong>源泉徴収 計算</strong></a><a href="../shohizei/"><strong>消費税 税込税抜</strong></a><a href="../keihi-anbun/"><strong>経費 按分</strong></a><a href="../fukugyo-20man/"><strong>副業 20万円</strong></a><a href="../inshi-ryoshusho/"><strong>領収書 印紙</strong></a><a href="../genka-shokyaku/"><strong>減価償却 定額法</strong></a><a href="../tesuryo/"><strong>手数料 手取り</strong></a><a href="../hiwari/"><strong>日割り計算</strong></a><a href="../rieki-ritsu/"><strong>利益率 原価率</strong></a><a href="../jikyu/"><strong>実質時給</strong></a><a href="../mokuhyo-uriage/"><strong>目標 必要販売数</strong></a><a href="../furusato/"><strong>ふるさと納税 上限</strong></a><a href="../kani-kazei/"><strong>簡易課税 比較</strong></a><a href="../invoice-keikasochi/"><strong>インボイス経過措置</strong></a><a href="../menzei-hantei/"><strong>免税事業者 判定</strong></a><a href="../shokibo-kyosai/"><strong>小規模企業共済 節税</strong></a><a href="../sonekibunki/"><strong>損益分岐点</strong></a><a href="../kyuyo-shotoku/"><strong>給与所得控除</strong></a></div></div></main><footer><div class="wrap">
+<p>※当サイトの計算結果は目安であり、税務・法律上の助言ではありません。利用により生じた損害について責任を負いかねます。</p>
+<p><a href="../about/">運営者情報・免責事項</a> ／ <a href="../privacy/">プライバシーポリシー</a></p>
+<p>© 2026 個人事業・副業の無料かんたん計算ツール</p></div></footer><script src="../assets/calc.js"></script>
+<script>
+var $=function(i){return document.getElementById(i)};
+
+function run(){var b=parseInt($('b').value,10)||0,y=Calc.yen;
+ if(b<=0){$('out').innerHTML='金額を入力してください。';return;}
+ var d=Calc.yotei(b);
+ if(!d.needed){$('out').innerHTML='<p class="big">予定納税の対象外の見込みです</p><p>前年分の予定納税基準額が15万円未満の場合、予定納税は原則ありません。</p>';return;}
+ $('out').innerHTML='<table><tr><td>第1期分（7月1日〜7月31日）</td><td>'+y(d.each)+'</td></tr><tr><td>第2期分（11月1日〜11月30日）</td><td>'+y(d.each)+'</td></tr><tr><td class="big">年内に納める合計（目安）</td><td class="big">'+y(d.each*2)+'</td></tr></table><p class="small">本年の確定申告で、確定した税額から予定納税の合計を差し引いて精算します。本年の見込みが前年より大幅に少ない場合は、減額申請の制度があります。</p>';}
+$('go').onclick=run;$('b').addEventListener('input',run);run();
+</script></body></html>

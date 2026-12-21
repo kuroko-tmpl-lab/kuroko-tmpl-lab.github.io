@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>住民税 計算ツール（所得割・均等割の目安）</title>
+<meta name="description" content="課税所得から住民税（所得割10%＋均等割）の目安を計算。個人事業主・副業の方の概算に。無料・登録不要。">
+<link rel="canonical" href="https://kuroko-tmpl-lab.github.io/juminzei/">
+<meta property="og:type" content="website"><meta property="og:title" content="住民税 計算ツール（所得割・均等割の目安）">
+<meta property="og:description" content="課税所得から住民税（所得割10%＋均等割）の目安を計算。個人事業主・副業の方の概算に。無料・登録不要。"><meta property="og:url" content="https://kuroko-tmpl-lab.github.io/juminzei/">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="../assets/style.css">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebSite", "name": "個人事業・副業の無料かんたん計算ツール", "url": "https://kuroko-tmpl-lab.github.io/"}, {"@context": "https://schema.org", "@type": "WebApplication", "name": "住民税の目安 かんたん計算", "url": "https://kuroko-tmpl-lab.github.io/juminzei/", "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "inLanguage": "ja", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "JPY"}, "description": "課税所得から住民税（所得割10%＋均等割）の目安を計算。個人事業主・副業の方の概算に。無料・登録不要。"}]</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "住民税はいつ払いますか？", "acceptedAnswer": {"@type": "Answer", "text": "個人事業主は、通常は6月・8月・10月・翌1月の4回（自治体により異なる）に分けて納めます。"}}, {"@type": "Question", "name": "副業の住民税が会社にバレませんか？", "acceptedAnswer": {"@type": "Answer", "text": "住民税の納付方法を「自分で納付（普通徴収）」にすると、会社経由の給与天引きとは別に納められる場合があります。ただし自治体の運用により異なるため、お住まいの市区町村にご確認ください。"}}, {"@type": "Question", "name": "所得が少なくても住民税はかかりますか？", "acceptedAnswer": {"@type": "Answer", "text": "所得が一定以下だと非課税になる場合があります。基準は自治体ごとに異なります。"}}]}</script>
+</head><body><header class="site"><div class="wrap"><a class="logo" href="../">個人事業・副業の無料かんたん計算ツール</a>
+<nav class="top"><a href="../gensen/">源泉徴収</a><a href="../shohizei/">消費税</a><a href="../aoiro-koujo/">青色控除</a><a href="../guide/">解説記事</a><a href="../#tools">ツール一覧</a></nav></div></header><main><div class="wrap"><p class="small"><a href="../">トップ</a> › 住民税の目安</p>
+<h1>住民税の目安 かんたん計算</h1><p class="lead">課税所得から、住民税の所得割と均等割の目安を計算します（調整控除前の概算）。</p>
+<div class="notice">この計算結果は<strong>目安</strong>です。税務上の判断を保証するものではありません。実際の申告・支払いは、国税庁の最新情報で確認するか、税務署・税理士にご相談ください。（最終更新: 2026-12-21）</div>
+<div class="card"><label for="ti">住民税の課税所得金額（円）</label><input id="ti" type="number" inputmode="numeric" min="0" value="3000000">
+<label for="kt">均等割（円）</label><input id="kt" type="number" min="0" value="5000">
+<p class="small">均等割は標準で年5,000円（都道府県1,500円＋市区町村3,500円）です。自治体により異なる場合があります。住民税の所得控除の額は、所得税と一部異なります（基礎控除の額など）。</p><button id="go" type="button">計算する</button><div id="out" class="result" aria-live="polite"></div></div>
+<h2>あわせて使いたいツール</h2><div class="list"><a href="../shotokuzei/"><strong>所得税 速算表</strong><span>課税所得金額を入れると、所得税と復興特別所得税の合計額、適用される税率を表示します。</span></a><a href="../furusato/"><strong>ふるさと納税 上限</strong><span>自己負担2,000円で寄附できる上限額の目安を計算します。</span></a><a href="../yotei-nozei/"><strong>予定納税</strong><span>予定納税の対象か、1回あたりの金額はいくらかを目安として計算します。</span></a></div>
+<div class="cta"><strong>記録・書類づくりをもっと楽に</strong><br><span class="small">経費・売上を1つのファイルで記録したい方向けのExcel/スプレッドシートテンプレートです。</span><br><a class="btn" href="https://kuroko-tmpl.booth.pm/items/9421059" rel="noopener" target="_blank">副業・個人事業の収支管理テンプレート（BOOTH）</a></div>
+<h2>計算のしかた・ポイント</h2><p>住民税（個人住民税）は、前年の所得に対して課される税金で、<strong>所得割</strong>と<strong>均等割</strong>の合計です。所得割の税率は標準で10%（都道府県4%＋市区町村6%）、均等割は標準で年5,000円です。</p>
+<p>個人事業主は、確定申告の内容をもとに市区町村が税額を計算し、6月ごろに納付書や通知書が届くのが一般的です（納付は年4回の分割が多い）。</p>
+<p class="small">住民税の課税所得は、所得税と控除の額が一部異なります（基礎控除の額など）。そのため所得税の課税所得をそのまま入れた結果は概算になります。実際の額は、お住まいの市区町村の通知で確認してください。</p>
+<h2>よくある質問</h2><h3>住民税はいつ払いますか？</h3><p>個人事業主は、通常は6月・8月・10月・翌1月の4回（自治体により異なる）に分けて納めます。</p><h3>副業の住民税が会社にバレませんか？</h3><p>住民税の納付方法を「自分で納付（普通徴収）」にすると、会社経由の給与天引きとは別に納められる場合があります。ただし自治体の運用により異なるため、お住まいの市区町村にご確認ください。</p><h3>所得が少なくても住民税はかかりますか？</h3><p>所得が一定以下だと非課税になる場合があります。基準は自治体ごとに異なります。</p>
+<h2>参考（公的情報）</h2><ul><li><a href="https://www.soumu.go.jp/main_sosiki/jichi_zeisei/czaisei/czaisei_seido/furusato/mechanism/deduction.html" rel="noopener" target="_blank">総務省 ふるさと納税のしくみ（住民税の控除の説明）</a></li><li><a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/2260.htm" rel="noopener" target="_blank">国税庁 No.2260 所得税の税率</a></li></ul>
+<p class="small">最終更新: 2026-12-21。制度は改正されることがあります。最新の情報は必ず公的ページでご確認ください。</p>
+<h2>そのほかのツール</h2><div class="list"><a href="../gensen/"><strong>源泉徴収 計算</strong></a><a href="../shohizei/"><strong>消費税 税込税抜</strong></a><a href="../keihi-anbun/"><strong>経費 按分</strong></a><a href="../aoiro-koujo/"><strong>青色申告 65万円</strong></a><a href="../fukugyo-20man/"><strong>副業 20万円</strong></a><a href="../inshi-ryoshusho/"><strong>領収書 印紙</strong></a><a href="../genka-shokyaku/"><strong>減価償却 定額法</strong></a><a href="../tesuryo/"><strong>手数料 手取り</strong></a><a href="../hiwari/"><strong>日割り計算</strong></a><a href="../rieki-ritsu/"><strong>利益率 原価率</strong></a><a href="../jikyu/"><strong>実質時給</strong></a><a href="../mokuhyo-uriage/"><strong>目標 必要販売数</strong></a><a href="../kani-kazei/"><strong>簡易課税 比較</strong></a><a href="../invoice-keikasochi/"><strong>インボイス経過措置</strong></a><a href="../menzei-hantei/"><strong>免税事業者 判定</strong></a><a href="../shokibo-kyosai/"><strong>小規模企業共済 節税</strong></a><a href="../sonekibunki/"><strong>損益分岐点</strong></a><a href="../kyuyo-shotoku/"><strong>給与所得控除</strong></a></div></div></main><footer><div class="wrap">
+<p>※当サイトの計算結果は目安であり、税務・法律上の助言ではありません。利用により生じた損害について責任を負いかねます。</p>
+<p><a href="../about/">運営者情報・免責事項</a> ／ <a href="../privacy/">プライバシーポリシー</a></p>
+<p>© 2026 個人事業・副業の無料かんたん計算ツール</p></div></footer><script src="../assets/calc.js"></script>
+<script>
+var $=function(i){return document.getElementById(i)};
+
+function run(){var t=parseInt($('ti').value,10)||0,k=parseInt($('kt').value,10)||0,y=Calc.yen;
+ if(t<=0){$('out').innerHTML='課税所得金額を入力してください。';return;}
+ var d=Calc.juminzei(t,k);
+ $('out').innerHTML='<table><tr><td>所得割（課税所得×10%）</td><td>'+y(d.shotokuwari)+'</td></tr><tr><td>均等割</td><td>'+y(d.kintou)+'</td></tr><tr><td class="big">住民税（目安）</td><td class="big">'+y(d.total)+'</td></tr></table><p class="small">調整控除・税額控除・森林環境税（年1,000円）は含んでいません。</p>';}
+$('go').onclick=run;['ti','kt'].forEach(function(i){$(i).addEventListener('input',run)});run();
+</script></body></html>

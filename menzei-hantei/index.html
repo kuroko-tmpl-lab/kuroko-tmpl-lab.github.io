@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>消費税 免税事業者 判定ツール（基準期間・特定期間の目安）</title>
+<meta name="description" content="基準期間（前々年）の課税売上高と特定期間の売上から、消費税の課税事業者になるかの目安をチェック。インボイス登録の有無も考慮。無料・登録不要。">
+<link rel="canonical" href="https://kuroko-tmpl-lab.github.io/menzei-hantei/">
+<meta property="og:type" content="website"><meta property="og:title" content="消費税 免税事業者 判定ツール（基準期間・特定期間の目安）">
+<meta property="og:description" content="基準期間（前々年）の課税売上高と特定期間の売上から、消費税の課税事業者になるかの目安をチェック。インボイス登録の有無も考慮。無料・登録不要。"><meta property="og:url" content="https://kuroko-tmpl-lab.github.io/menzei-hantei/">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="../assets/style.css">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebSite", "name": "個人事業・副業の無料かんたん計算ツール", "url": "https://kuroko-tmpl-lab.github.io/"}, {"@context": "https://schema.org", "@type": "WebApplication", "name": "消費税の課税事業者になるか チェック", "url": "https://kuroko-tmpl-lab.github.io/menzei-hantei/", "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "inLanguage": "ja", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "JPY"}, "description": "基準期間（前々年）の課税売上高と特定期間の売上から、消費税の課税事業者になるかの目安をチェック。インボイス登録の有無も考慮。無料・登録不要。"}]</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "売上が1,000万円ちょうどの場合は？", "acceptedAnswer": {"@type": "Answer", "text": "基準期間の課税売上高が「1,000万円以下」なら免税の対象です。1,000万円ちょうどは免税の範囲です。"}}, {"@type": "Question", "name": "インボイス登録をやめることはできますか？", "acceptedAnswer": {"@type": "Answer", "text": "登録の取りやめの届出ができます。ただし、課税事業者の選択などにより、一定期間は課税事業者のままとなる場合があります。国税庁の案内で確認してください。"}}, {"@type": "Question", "name": "特定期間の判定は毎年必要ですか？", "acceptedAnswer": {"@type": "Answer", "text": "毎年、前年1〜6月の状況で判定します。給与等の支払額による判定に切り替えることも可能です。"}}]}</script>
+</head><body><header class="site"><div class="wrap"><a class="logo" href="../">個人事業・副業の無料かんたん計算ツール</a>
+<nav class="top"><a href="../gensen/">源泉徴収</a><a href="../shohizei/">消費税</a><a href="../aoiro-koujo/">青色控除</a><a href="../guide/">解説記事</a><a href="../#tools">ツール一覧</a></nav></div></header><main><div class="wrap"><p class="small"><a href="../">トップ</a> › 免税事業者 判定</p>
+<h1>消費税の課税事業者になるか チェック</h1><p class="lead">1,000万円の判定の目安をチェックします。</p>
+<div class="notice">この計算結果は<strong>目安</strong>です。税務上の判断を保証するものではありません。実際の申告・支払いは、国税庁の最新情報で確認するか、税務署・税理士にご相談ください。（最終更新: 2026-12-21）</div>
+<div class="card"><label for="k">基準期間（前々年）の課税売上高（税抜、円）</label><input id="k" type="number" inputmode="numeric" min="0" value="8000000">
+<label for="t">特定期間（前年の1月1日〜6月30日）の課税売上高（税抜、円）</label><input id="t" type="number" inputmode="numeric" min="0" value="4000000">
+<label for="g">特定期間に支払った給与等の合計（円）</label><input id="g" type="number" inputmode="numeric" min="0" value="0">
+<label class="check"><input type="checkbox" id="inv"> インボイス発行事業者の登録を受けている（または受ける予定）</label>
+<p class="small">個人事業者の特定期間は「前年の1月1日から6月30日」です。特定期間は、課税売上高の代わりに給与等の支払額で判定することもできます（どちらか一方でよい）。</p><button id="go" type="button">計算する</button><div id="out" class="result" aria-live="polite"></div></div>
+<h2>あわせて使いたいツール</h2><div class="list"><a href="../kani-kazei/"><strong>簡易課税 比較</strong><span>消費税の納付額を、本則課税と簡易課税などで比べる目安ツールです。</span></a><a href="../invoice-keikasochi/"><strong>インボイス経過措置</strong><span>登録のない事業者への支払いで、控除できる消費税額の目安を計算します。</span></a><a href="../shohizei/"><strong>消費税 税込税抜</strong><span>税込金額と税抜金額を相互に変換します。端数処理は切り捨て・四捨五入・切り上げから選べます。</span></a></div>
+<div class="cta"><strong>記録・書類づくりをもっと楽に</strong><br><span class="small">請求書づくりの手間を減らしたい方向けのExcelテンプレートです（インボイス記載欄・消費税計算つき）。</span><br><a class="btn" href="https://kuroko-tmpl.booth.pm/items/9421119" rel="noopener" target="_blank">見積書・請求書・納品書テンプレート（BOOTH）</a></div>
+<h2>計算のしかた・ポイント</h2><p>消費税は、<strong>基準期間（個人は前々年）の課税売上高が1,000万円以下</strong>なら、原則として納税が免除されます（免税事業者）。ただし、次の場合は課税事業者になります。</p>
+<ul><li>基準期間の課税売上高が1,000万円を超える。</li><li>特定期間（個人は前年の1月1日〜6月30日）の課税売上高が1,000万円を超える（給与等の支払額が1,000万円を超えるかで判定することも可能）。</li><li>インボイス発行事業者の登録を受ける（登録した日から課税事業者）。</li><li>「消費税課税事業者選択届出書」を提出する。</li></ul>
+<p>課税売上高は、原則として消費税を除いた金額（税抜）で判定します。</p>
+<p class="small">個人事業者は「年の売上」を基準にするため、開業初年・2年目は、基準期間がありません。その場合の判定は、国税庁の案内で確認してください。</p>
+<h2>よくある質問</h2><h3>売上が1,000万円ちょうどの場合は？</h3><p>基準期間の課税売上高が「1,000万円以下」なら免税の対象です。1,000万円ちょうどは免税の範囲です。</p><h3>インボイス登録をやめることはできますか？</h3><p>登録の取りやめの届出ができます。ただし、課税事業者の選択などにより、一定期間は課税事業者のままとなる場合があります。国税庁の案内で確認してください。</p><h3>特定期間の判定は毎年必要ですか？</h3><p>毎年、前年1〜6月の状況で判定します。給与等の支払額による判定に切り替えることも可能です。</p>
+<h2>参考（公的情報）</h2><ul><li><a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6501.htm" rel="noopener" target="_blank">国税庁 No.6501 納税義務の免除</a></li><li><a href="https://www.nta.go.jp/law/shitsugi/shohi/22/08.htm" rel="noopener" target="_blank">国税庁 特定期間の課税売上高による免税事業者の判定</a></li></ul>
+<p class="small">最終更新: 2026-12-21。制度は改正されることがあります。最新の情報は必ず公的ページでご確認ください。</p>
+<h2>そのほかのツール</h2><div class="list"><a href="../gensen/"><strong>源泉徴収 計算</strong></a><a href="../keihi-anbun/"><strong>経費 按分</strong></a><a href="../aoiro-koujo/"><strong>青色申告 65万円</strong></a><a href="../fukugyo-20man/"><strong>副業 20万円</strong></a><a href="../inshi-ryoshusho/"><strong>領収書 印紙</strong></a><a href="../genka-shokyaku/"><strong>減価償却 定額法</strong></a><a href="../tesuryo/"><strong>手数料 手取り</strong></a><a href="../hiwari/"><strong>日割り計算</strong></a><a href="../rieki-ritsu/"><strong>利益率 原価率</strong></a><a href="../jikyu/"><strong>実質時給</strong></a><a href="../mokuhyo-uriage/"><strong>目標 必要販売数</strong></a><a href="../shotokuzei/"><strong>所得税 速算表</strong></a><a href="../juminzei/"><strong>住民税の目安</strong></a><a href="../furusato/"><strong>ふるさと納税 上限</strong></a><a href="../shokibo-kyosai/"><strong>小規模企業共済 節税</strong></a><a href="../yotei-nozei/"><strong>予定納税</strong></a><a href="../sonekibunki/"><strong>損益分岐点</strong></a><a href="../kyuyo-shotoku/"><strong>給与所得控除</strong></a></div></div></main><footer><div class="wrap">
+<p>※当サイトの計算結果は目安であり、税務・法律上の助言ではありません。利用により生じた損害について責任を負いかねます。</p>
+<p><a href="../about/">運営者情報・免責事項</a> ／ <a href="../privacy/">プライバシーポリシー</a></p>
+<p>© 2026 個人事業・副業の無料かんたん計算ツール</p></div></footer><script src="../assets/calc.js"></script>
+<script>
+var $=function(i){return document.getElementById(i)};
+
+function run(){var k=parseInt($('k').value,10)||0,t=parseInt($('t').value,10)||0,g=parseInt($('g').value,10)||0,inv=$('inv').checked,L=10000000,m=[],r;
+ if(inv){m.push('インボイス発行事業者の登録を受けると、売上規模にかかわらず課税事業者になります。');}
+ if(k>L){m.push('基準期間の課税売上高が1,000万円を超えています。<strong>課税事業者</strong>です。');}
+ if(t>L&&g>L){m.push('特定期間の課税売上高も給与等も1,000万円を超えています。<strong>課税事業者</strong>です。');}
+ else if(t>L||g>L){m.push('特定期間の課税売上高または給与等の支払額が1,000万円を超えています。どちらで判定するかは選べるため、有利な方で判定できます（片方が1,000万円以下なら免税のまま判定できる場合があります）。');}
+ var taxable=inv||k>L||(t>L&&g>L);
+ var h='<p class="big">'+(taxable?'課税事業者になる見込みです':'免税事業者のままの見込みです')+'</p>';
+ if(!taxable&&(t>L||g>L)){h='<p class="big">判定方法によって結果が変わります</p>';}
+ $('out').innerHTML=h+(m.length?'<ul><li>'+m.join('</li><li>')+'</li></ul>':'<p>基準期間・特定期間とも1,000万円以下で、登録もしていないため、免税事業者の見込みです。</p>')+'<p class="small">相続・合併・新設法人・高額特定資産の取得など、ほかの特例は考慮していません。</p>';}
+$('go').onclick=run;['k','t','g','inv'].forEach(function(i){$(i).addEventListener('input',run);$(i).addEventListener('change',run)});run();
+</script></body></html>

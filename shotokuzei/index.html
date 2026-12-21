@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>所得税 計算ツール（課税所得から税額の目安・速算表）</title>
+<meta name="description" content="課税所得金額から所得税（復興特別所得税込み）の税額と税率区分を計算。国税庁の速算表に基づく目安。無料・登録不要。">
+<link rel="canonical" href="https://kuroko-tmpl-lab.github.io/shotokuzei/">
+<meta property="og:type" content="website"><meta property="og:title" content="所得税 計算ツール（課税所得から税額の目安・速算表）">
+<meta property="og:description" content="課税所得金額から所得税（復興特別所得税込み）の税額と税率区分を計算。国税庁の速算表に基づく目安。無料・登録不要。"><meta property="og:url" content="https://kuroko-tmpl-lab.github.io/shotokuzei/">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="../assets/style.css">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebSite", "name": "個人事業・副業の無料かんたん計算ツール", "url": "https://kuroko-tmpl-lab.github.io/"}, {"@context": "https://schema.org", "@type": "WebApplication", "name": "所得税の税額 かんたん計算（速算表）", "url": "https://kuroko-tmpl-lab.github.io/shotokuzei/", "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "inLanguage": "ja", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "JPY"}, "description": "課税所得金額から所得税（復興特別所得税込み）の税額と税率区分を計算。国税庁の速算表に基づく目安。無料・登録不要。"}]</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "課税所得はどうやって求めますか？", "acceptedAnswer": {"@type": "Answer", "text": "事業所得なら、収入から必要経費と青色申告特別控除を引いて所得を出し、そこから基礎控除や社会保険料控除などの所得控除を引きます。"}}, {"@type": "Question", "name": "住民税はこの計算に含まれますか？", "acceptedAnswer": {"@type": "Answer", "text": "含まれません。住民税は「住民税の目安」ツールで確認できます。"}}, {"@type": "Question", "name": "源泉徴収された税金はどうなりますか？", "acceptedAnswer": {"@type": "Answer", "text": "確定申告で計算した所得税額から、すでに源泉徴収された額を差し引いて精算します。"}}]}</script>
+</head><body><header class="site"><div class="wrap"><a class="logo" href="../">個人事業・副業の無料かんたん計算ツール</a>
+<nav class="top"><a href="../gensen/">源泉徴収</a><a href="../shohizei/">消費税</a><a href="../aoiro-koujo/">青色控除</a><a href="../guide/">解説記事</a><a href="../#tools">ツール一覧</a></nav></div></header><main><div class="wrap"><p class="small"><a href="../">トップ</a> › 所得税 速算表</p>
+<h1>所得税の税額 かんたん計算（速算表）</h1><p class="lead">課税所得金額を入れると、所得税と復興特別所得税の合計額、適用される税率を表示します。</p>
+<div class="notice">この計算結果は<strong>目安</strong>です。税務上の判断を保証するものではありません。実際の申告・支払いは、国税庁の最新情報で確認するか、税務署・税理士にご相談ください。（最終更新: 2026-12-21）</div>
+<div class="card"><label for="ti">課税所得金額（円）</label><input id="ti" type="number" inputmode="numeric" min="0" value="3000000">
+<p class="small">課税所得 ＝ 所得（収入−経費、青色申告特別控除後など）から、基礎控除・社会保険料控除などの所得控除を引いた金額です。</p><button id="go" type="button">計算する</button><div id="out" class="result" aria-live="polite"></div></div>
+<h2>あわせて使いたいツール</h2><div class="list"><a href="../juminzei/"><strong>住民税の目安</strong><span>課税所得から、住民税の所得割と均等割の目安を計算します（調整控除前の概算）。</span></a><a href="../kyuyo-shotoku/"><strong>給与所得控除</strong><span>年間の給与収入から、給与所得控除額と給与所得の目安を計算します。</span></a><a href="../shokibo-kyosai/"><strong>小規模企業共済 節税</strong><span>掛金が全額所得控除になる前提で、軽減額の目安を計算します。</span></a></div>
+<div class="cta"><strong>記録・書類づくりをもっと楽に</strong><br><span class="small">経費・売上を1つのファイルで記録したい方向けのExcel/スプレッドシートテンプレートです。</span><br><a class="btn" href="https://kuroko-tmpl.booth.pm/items/9421059" rel="noopener" target="_blank">副業・個人事業の収支管理テンプレート（BOOTH）</a></div>
+<h2>計算のしかた・ポイント</h2><p>所得税は、課税所得金額に応じた税率を掛け、控除額を引く「速算表」で計算します。税率は5%〜45%の7段階です（超過累進税率）。</p>
+<table class="ref"><tr><th>課税所得</th><th>税率</th><th>控除額</th></tr><tr><td>195万円以下</td><td>5%</td><td>0円</td></tr><tr><td>195万円超 330万円以下</td><td>10%</td><td>97,500円</td></tr><tr><td>330万円超 695万円以下</td><td>20%</td><td>427,500円</td></tr><tr><td>695万円超 900万円以下</td><td>23%</td><td>636,000円</td></tr><tr><td>900万円超 1,800万円以下</td><td>33%</td><td>1,536,000円</td></tr><tr><td>1,800万円超 4,000万円以下</td><td>40%</td><td>2,796,000円</td></tr><tr><td>4,000万円超</td><td>45%</td><td>4,796,000円</td></tr></table>
+<p>2037年（令和19年）分までは、所得税額に2.1%を掛けた復興特別所得税が上乗せされます。</p>
+<p class="small">「課税所得が330万円なのに税率20%がかかる」わけではなく、超えた部分にだけ高い税率がかかります。速算表はその計算を1回の式にまとめたものです。</p>
+<h2>よくある質問</h2><h3>課税所得はどうやって求めますか？</h3><p>事業所得なら、収入から必要経費と青色申告特別控除を引いて所得を出し、そこから基礎控除や社会保険料控除などの所得控除を引きます。</p><h3>住民税はこの計算に含まれますか？</h3><p>含まれません。住民税は「住民税の目安」ツールで確認できます。</p><h3>源泉徴収された税金はどうなりますか？</h3><p>確定申告で計算した所得税額から、すでに源泉徴収された額を差し引いて精算します。</p>
+<h2>参考（公的情報）</h2><ul><li><a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/2260.htm" rel="noopener" target="_blank">国税庁 No.2260 所得税の税率</a></li></ul>
+<p class="small">最終更新: 2026-12-21。制度は改正されることがあります。最新の情報は必ず公的ページでご確認ください。</p>
+<h2>そのほかのツール</h2><div class="list"><a href="../gensen/"><strong>源泉徴収 計算</strong></a><a href="../shohizei/"><strong>消費税 税込税抜</strong></a><a href="../keihi-anbun/"><strong>経費 按分</strong></a><a href="../aoiro-koujo/"><strong>青色申告 65万円</strong></a><a href="../fukugyo-20man/"><strong>副業 20万円</strong></a><a href="../inshi-ryoshusho/"><strong>領収書 印紙</strong></a><a href="../genka-shokyaku/"><strong>減価償却 定額法</strong></a><a href="../tesuryo/"><strong>手数料 手取り</strong></a><a href="../hiwari/"><strong>日割り計算</strong></a><a href="../rieki-ritsu/"><strong>利益率 原価率</strong></a><a href="../jikyu/"><strong>実質時給</strong></a><a href="../mokuhyo-uriage/"><strong>目標 必要販売数</strong></a><a href="../furusato/"><strong>ふるさと納税 上限</strong></a><a href="../kani-kazei/"><strong>簡易課税 比較</strong></a><a href="../invoice-keikasochi/"><strong>インボイス経過措置</strong></a><a href="../menzei-hantei/"><strong>免税事業者 判定</strong></a><a href="../yotei-nozei/"><strong>予定納税</strong></a><a href="../sonekibunki/"><strong>損益分岐点</strong></a></div></div></main><footer><div class="wrap">
+<p>※当サイトの計算結果は目安であり、税務・法律上の助言ではありません。利用により生じた損害について責任を負いかねます。</p>
+<p><a href="../about/">運営者情報・免責事項</a> ／ <a href="../privacy/">プライバシーポリシー</a></p>
+<p>© 2026 個人事業・副業の無料かんたん計算ツール</p></div></footer><script src="../assets/calc.js"></script>
+<script>
+var $=function(i){return document.getElementById(i)};
+
+function run(){var t=parseInt($('ti').value,10)||0,y=Calc.yen;
+ if(t<=0){$('out').innerHTML='課税所得金額を入力してください。';return;}
+ var d=Calc.shotokuzei(t);
+ $('out').innerHTML='<table><tr><td>課税所得（1,000円未満切捨て）</td><td>'+y(d.taxable)+'</td></tr><tr><td>適用税率</td><td>'+Math.round(d.rate*100)+'%</td></tr><tr><td>所得税額</td><td>'+y(d.base)+'</td></tr><tr><td>復興特別所得税（2.1%）</td><td>'+y(d.fukko)+'</td></tr><tr><td class="big">合計（目安）</td><td class="big">'+y(d.total)+'</td></tr></table><p class="small">確定申告では、納付額の100円未満は切り捨てになります（上記を100円未満切捨てにすると '+y(d.totalFloor100)+'）。源泉徴収済みの税額や税額控除は考慮していません。</p>';}
+$('go').onclick=run;$('ti').addEventListener('input',run);run();
+</script></body></html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>小規模企業共済 節税額 計算ツール（掛金から税の軽減額の目安）</title>
+<meta name="description" content="小規模企業共済の月額掛金から、所得税・住民税の軽減額の目安を計算。個人事業主の節税の検討に。無料・登録不要。">
+<link rel="canonical" href="https://kuroko-tmpl-lab.github.io/shokibo-kyosai/">
+<meta property="og:type" content="website"><meta property="og:title" content="小規模企業共済 節税額 計算ツール（掛金から税の軽減額の目安）">
+<meta property="og:description" content="小規模企業共済の月額掛金から、所得税・住民税の軽減額の目安を計算。個人事業主の節税の検討に。無料・登録不要。"><meta property="og:url" content="https://kuroko-tmpl-lab.github.io/shokibo-kyosai/">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="../assets/style.css">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebSite", "name": "個人事業・副業の無料かんたん計算ツール", "url": "https://kuroko-tmpl-lab.github.io/"}, {"@context": "https://schema.org", "@type": "WebApplication", "name": "小規模企業共済の節税額 目安", "url": "https://kuroko-tmpl-lab.github.io/shokibo-kyosai/", "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "inLanguage": "ja", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "JPY"}, "description": "小規模企業共済の月額掛金から、所得税・住民税の軽減額の目安を計算。個人事業主の節税の検討に。無料・登録不要。"}]</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "途中で掛金を変えられますか？", "acceptedAnswer": {"@type": "Answer", "text": "掛金の増額・減額が可能です（条件あり）。詳しくは中小機構の案内で確認してください。"}}, {"@type": "Question", "name": "会社員の副業でも加入できますか？", "acceptedAnswer": {"@type": "Answer", "text": "加入できる対象は、個人事業主や小規模企業の役員などに限られます。副業の方は、開業届を出しているかなど条件を確認してください。"}}, {"@type": "Question", "name": "掛金は経費になりますか？", "acceptedAnswer": {"@type": "Answer", "text": "経費ではなく「所得控除」の扱いです。事業所得の計算からは引かれず、課税所得の計算で引かれます。"}}]}</script>
+</head><body><header class="site"><div class="wrap"><a class="logo" href="../">個人事業・副業の無料かんたん計算ツール</a>
+<nav class="top"><a href="../gensen/">源泉徴収</a><a href="../shohizei/">消費税</a><a href="../aoiro-koujo/">青色控除</a><a href="../guide/">解説記事</a><a href="../#tools">ツール一覧</a></nav></div></header><main><div class="wrap"><p class="small"><a href="../">トップ</a> › 小規模企業共済 節税</p>
+<h1>小規模企業共済の節税額 目安</h1><p class="lead">掛金が全額所得控除になる前提で、軽減額の目安を計算します。</p>
+<div class="notice">この計算結果は<strong>目安</strong>です。税務上の判断を保証するものではありません。実際の申告・支払いは、国税庁の最新情報で確認するか、税務署・税理士にご相談ください。（最終更新: 2026-12-21）</div>
+<div class="card"><div class="row"><div><label for="mo">月額掛金（円）</label><input id="mo" type="number" inputmode="numeric" min="1000" max="70000" step="500" value="70000"></div>
+<div><label for="rt">所得税の税率</label><select id="rt"><option value="0.05">5%</option><option value="0.10">10%</option><option value="0.20" selected>20%</option><option value="0.23">23%</option><option value="0.33">33%</option><option value="0.40">40%</option><option value="0.45">45%</option></select></div></div>
+<p class="small">掛金は月1,000円〜70,000円（500円単位）です。税率は、課税所得に応じた区分を選んでください（「所得税 速算表」ツールで確認できます）。</p><button id="go" type="button">計算する</button><div id="out" class="result" aria-live="polite"></div></div>
+<h2>あわせて使いたいツール</h2><div class="list"><a href="../shotokuzei/"><strong>所得税 速算表</strong><span>課税所得金額を入れると、所得税と復興特別所得税の合計額、適用される税率を表示します。</span></a><a href="../aoiro-koujo/"><strong>青色申告 65万円</strong><span>いくつかの質問に答えるだけで、青色申告特別控除の目安額と、おおまかな節税額の目安を表示します。</span></a><a href="../juminzei/"><strong>住民税の目安</strong><span>課税所得から、住民税の所得割と均等割の目安を計算します（調整控除前の概算）。</span></a></div>
+<div class="cta"><strong>記録・書類づくりをもっと楽に</strong><br><span class="small">経費・売上を1つのファイルで記録したい方向けのExcel/スプレッドシートテンプレートです。</span><br><a class="btn" href="https://kuroko-tmpl.booth.pm/items/9421059" rel="noopener" target="_blank">副業・個人事業の収支管理テンプレート（BOOTH）</a></div>
+<h2>計算のしかた・ポイント</h2><p>小規模企業共済は、個人事業主や小規模企業の役員のための退職金制度のような共済です（運営: 中小機構）。支払った掛金は、<strong>全額が「小規模企業共済等掛金控除」として所得控除</strong>の対象になります。</p>
+<p>節税額の目安は <code>年間掛金 ×（所得税率 × 1.021 ＋ 住民税率10%）</code> です。たとえば月7万円（年84万円）を掛け、所得税率20%なら、84万円 × (0.204 ＋ 0.10) ≒ 25万円程度が軽減の目安になります。</p>
+<p class="small">受け取り時（廃業・退職時など）には、共済金に所得税がかかる場合があります（退職所得または一時所得などの扱い）。受け取り方法により異なるため、加入前に中小機構の案内で確認してください。</p>
+<h2>よくある質問</h2><h3>途中で掛金を変えられますか？</h3><p>掛金の増額・減額が可能です（条件あり）。詳しくは中小機構の案内で確認してください。</p><h3>会社員の副業でも加入できますか？</h3><p>加入できる対象は、個人事業主や小規模企業の役員などに限られます。副業の方は、開業届を出しているかなど条件を確認してください。</p><h3>掛金は経費になりますか？</h3><p>経費ではなく「所得控除」の扱いです。事業所得の計算からは引かれず、課税所得の計算で引かれます。</p>
+<h2>参考（公的情報）</h2><ul><li><a href="https://www.smrj.go.jp/kyosai/skyosai/" rel="noopener" target="_blank">中小機構 小規模企業共済</a></li><li><a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1135.htm" rel="noopener" target="_blank">国税庁 No.1135 小規模企業共済等掛金控除</a></li></ul>
+<p class="small">最終更新: 2026-12-21。制度は改正されることがあります。最新の情報は必ず公的ページでご確認ください。</p>
+<h2>そのほかのツール</h2><div class="list"><a href="../gensen/"><strong>源泉徴収 計算</strong></a><a href="../shohizei/"><strong>消費税 税込税抜</strong></a><a href="../keihi-anbun/"><strong>経費 按分</strong></a><a href="../fukugyo-20man/"><strong>副業 20万円</strong></a><a href="../inshi-ryoshusho/"><strong>領収書 印紙</strong></a><a href="../genka-shokyaku/"><strong>減価償却 定額法</strong></a><a href="../tesuryo/"><strong>手数料 手取り</strong></a><a href="../hiwari/"><strong>日割り計算</strong></a><a href="../rieki-ritsu/"><strong>利益率 原価率</strong></a><a href="../jikyu/"><strong>実質時給</strong></a><a href="../mokuhyo-uriage/"><strong>目標 必要販売数</strong></a><a href="../furusato/"><strong>ふるさと納税 上限</strong></a><a href="../kani-kazei/"><strong>簡易課税 比較</strong></a><a href="../invoice-keikasochi/"><strong>インボイス経過措置</strong></a><a href="../menzei-hantei/"><strong>免税事業者 判定</strong></a><a href="../yotei-nozei/"><strong>予定納税</strong></a><a href="../sonekibunki/"><strong>損益分岐点</strong></a><a href="../kyuyo-shotoku/"><strong>給与所得控除</strong></a></div></div></main><footer><div class="wrap">
+<p>※当サイトの計算結果は目安であり、税務・法律上の助言ではありません。利用により生じた損害について責任を負いかねます。</p>
+<p><a href="../about/">運営者情報・免責事項</a> ／ <a href="../privacy/">プライバシーポリシー</a></p>
+<p>© 2026 個人事業・副業の無料かんたん計算ツール</p></div></footer><script src="../assets/calc.js"></script>
+<script>
+var $=function(i){return document.getElementById(i)};
+
+function run(){var m=parseInt($('mo').value,10)||0,r=parseFloat($('rt').value),y=Calc.yen;
+ if(m<1000){$('out').innerHTML='月額掛金を入力してください。';return;}
+ if(m>70000){m=70000;}
+ var d=Calc.kyosai(m,r);
+ $('out').innerHTML='<table><tr><td>年間の掛金（全額が所得控除）</td><td>'+y(d.yearly)+'</td></tr><tr><td>所得税・住民税の合計の軽減額（目安）</td><td class="big">'+y(d.saving)+'</td></tr></table><p class="small">実効的な税率（所得税×1.021＋住民税10%）= '+(d.eff*100).toFixed(2)+'% で計算。掛金は将来、共済金として受け取る際に課税される場合があります（節税というより課税の繰り延べの面もあります）。</p>';}
+$('go').onclick=run;['mo','rt'].forEach(function(i){$(i).addEventListener('input',run)});run();
+</script></body></html>

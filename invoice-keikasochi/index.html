@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>インボイス 経過措置 計算ツール（免税事業者からの仕入の控除割合）</title>
+<meta name="description" content="インボイス未登録の事業者からの仕入で、仕入税額控除できる額の目安を計算。令和8年10月以降の控除割合（70%→50%→30%）に対応。無料・登録不要。">
+<link rel="canonical" href="https://kuroko-tmpl-lab.github.io/invoice-keikasochi/">
+<meta property="og:type" content="website"><meta property="og:title" content="インボイス 経過措置 計算ツール（免税事業者からの仕入の控除割合）">
+<meta property="og:description" content="インボイス未登録の事業者からの仕入で、仕入税額控除できる額の目安を計算。令和8年10月以降の控除割合（70%→50%→30%）に対応。無料・登録不要。"><meta property="og:url" content="https://kuroko-tmpl-lab.github.io/invoice-keikasochi/">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="../assets/style.css">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebSite", "name": "個人事業・副業の無料かんたん計算ツール", "url": "https://kuroko-tmpl-lab.github.io/"}, {"@context": "https://schema.org", "@type": "WebApplication", "name": "免税事業者からの仕入 経過措置の控除額", "url": "https://kuroko-tmpl-lab.github.io/invoice-keikasochi/", "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "inLanguage": "ja", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "JPY"}, "description": "インボイス未登録の事業者からの仕入で、仕入税額控除できる額の目安を計算。令和8年10月以降の控除割合（70%→50%→30%）に対応。無料・登録不要。"}]</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "取引先が登録していない場合、支払額を下げてもよいですか？", "acceptedAnswer": {"@type": "Answer", "text": "消費税の負担を理由に一方的に報酬を引き下げることは、独占禁止法・下請法上の問題になる場合があります。公正取引委員会などの案内を確認してください。"}}, {"@type": "Question", "name": "免税事業者は、いつまでインボイス登録しなくてよいですか？", "acceptedAnswer": {"@type": "Answer", "text": "登録は任意です。ただし、取引先が課税事業者の場合、登録がないと取引先の控除が制限されるため、取引条件に影響することがあります。経過措置の割合も段階的に下がります。"}}, {"@type": "Question", "name": "自分が受け取る側の場合は？", "acceptedAnswer": {"@type": "Answer", "text": "自分が登録していない場合、取引先がこの経過措置の割合で控除できるので、直ちに全額負担にはなりません。ただし割合は段階的に低くなります。"}}]}</script>
+</head><body><header class="site"><div class="wrap"><a class="logo" href="../">個人事業・副業の無料かんたん計算ツール</a>
+<nav class="top"><a href="../gensen/">源泉徴収</a><a href="../shohizei/">消費税</a><a href="../aoiro-koujo/">青色控除</a><a href="../guide/">解説記事</a><a href="../#tools">ツール一覧</a></nav></div></header><main><div class="wrap"><p class="small"><a href="../">トップ</a> › インボイス経過措置</p>
+<h1>免税事業者からの仕入 経過措置の控除額</h1><p class="lead">登録のない事業者への支払いで、控除できる消費税額の目安を計算します。</p>
+<div class="notice">この計算結果は<strong>目安</strong>です。税務上の判断を保証するものではありません。実際の申告・支払いは、国税庁の最新情報で確認するか、税務署・税理士にご相談ください。（最終更新: 2026-12-21）</div>
+<div class="card"><div class="row"><div><label for="am">支払った金額（税込、円）</label><input id="am" type="number" inputmode="numeric" min="0" value="110000"></div>
+<div><label for="rt">税率</label><select id="rt"><option value="0.10">10%</option><option value="0.08">8%（軽減）</option></select></div></div>
+<label for="pd">課税仕入れの時期</label><select id="pd"><option value="0.8">令和8年9月30日まで（80%）</option><option value="0.7" selected>令和8年10月1日〜令和10年9月30日（70%）</option><option value="0.5">令和10年10月1日〜令和12年9月30日（50%）</option><option value="0.3">令和12年10月1日〜令和13年9月30日（30%）</option><option value="0">令和13年10月1日以降（0%）</option></select>
+<p class="small">請求書の発行者が適格請求書発行事業者（登録番号あり）なら、全額（100%）を控除できます。この経過措置は、登録のない事業者等への支払いが対象で、帳簿への記載などの条件があります。</p><button id="go" type="button">計算する</button><div id="out" class="result" aria-live="polite"></div></div>
+<h2>あわせて使いたいツール</h2><div class="list"><a href="../kani-kazei/"><strong>簡易課税 比較</strong><span>消費税の納付額を、本則課税と簡易課税などで比べる目安ツールです。</span></a><a href="../menzei-hantei/"><strong>免税事業者 判定</strong><span>1,000万円の判定の目安をチェックします。</span></a><a href="../shohizei/"><strong>消費税 税込税抜</strong><span>税込金額と税抜金額を相互に変換します。端数処理は切り捨て・四捨五入・切り上げから選べます。</span></a></div>
+<div class="cta"><strong>記録・書類づくりをもっと楽に</strong><br><span class="small">請求書づくりの手間を減らしたい方向けのExcelテンプレートです（インボイス記載欄・消費税計算つき）。</span><br><a class="btn" href="https://kuroko-tmpl.booth.pm/items/9421119" rel="noopener" target="_blank">見積書・請求書・納品書テンプレート（BOOTH）</a></div>
+<h2>計算のしかた・ポイント</h2><p>インボイス制度では、原則として、適格請求書（インボイス）がない仕入れ・経費は、消費税の仕入税額控除を受けられません。ただし、制度開始後の負担を和らげるため、<strong>登録のない事業者（免税事業者等）からの課税仕入れ</strong>について、次の割合で控除できる経過措置が設けられています。</p>
+<table class="ref"><tr><th>期間</th><th>控除できる割合</th></tr><tr><td>令和5年10月1日〜令和8年9月30日</td><td>80%</td></tr><tr><td>令和8年10月1日〜令和10年9月30日</td><td>70%</td></tr><tr><td>令和10年10月1日〜令和12年9月30日</td><td>50%</td></tr><tr><td>令和12年10月1日〜令和13年9月30日</td><td>30%</td></tr><tr><td>令和13年10月1日以降</td><td>なし</td></tr></table>
+<p>令和8年度税制改正により、令和8年10月以降の割合が見直されました（従来案は令和8年10月から50%）。割合は、課税仕入れを行った時期（原則、商品なら引渡しの日）で判断します。区分記載請求書と同様の事項が書かれた請求書等の保存と、経過措置の適用を受ける旨を記載した帳簿が必要です。</p>
+<p class="small">一定の規模を超える仕入れ（免税事業者等からの課税仕入れの合計が年間1億円（税込）を超える部分など）は対象外になる定めもあります。詳しくは国税庁の最新のQ&Aをご確認ください。</p>
+<h2>よくある質問</h2><h3>取引先が登録していない場合、支払額を下げてもよいですか？</h3><p>消費税の負担を理由に一方的に報酬を引き下げることは、独占禁止法・下請法上の問題になる場合があります。公正取引委員会などの案内を確認してください。</p><h3>免税事業者は、いつまでインボイス登録しなくてよいですか？</h3><p>登録は任意です。ただし、取引先が課税事業者の場合、登録がないと取引先の控除が制限されるため、取引条件に影響することがあります。経過措置の割合も段階的に下がります。</p><h3>自分が受け取る側の場合は？</h3><p>自分が登録していない場合、取引先がこの経過措置の割合で控除できるので、直ちに全額負担にはなりません。ただし割合は段階的に低くなります。</p>
+<h2>参考（公的情報）</h2><ul><li><a href="https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/invoice-review/index.htm" rel="noopener" target="_blank">国税庁 令和8年度税制改正特集（インボイス制度）</a></li><li><a href="https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/pdf/qa/113-3.pdf" rel="noopener" target="_blank">国税庁 インボイスQ&A（令和8年10月1日前後の取引に係る経過措置）</a></li></ul>
+<p class="small">最終更新: 2026-12-21。制度は改正されることがあります。最新の情報は必ず公的ページでご確認ください。</p>
+<h2>そのほかのツール</h2><div class="list"><a href="../gensen/"><strong>源泉徴収 計算</strong></a><a href="../keihi-anbun/"><strong>経費 按分</strong></a><a href="../aoiro-koujo/"><strong>青色申告 65万円</strong></a><a href="../fukugyo-20man/"><strong>副業 20万円</strong></a><a href="../inshi-ryoshusho/"><strong>領収書 印紙</strong></a><a href="../genka-shokyaku/"><strong>減価償却 定額法</strong></a><a href="../tesuryo/"><strong>手数料 手取り</strong></a><a href="../hiwari/"><strong>日割り計算</strong></a><a href="../rieki-ritsu/"><strong>利益率 原価率</strong></a><a href="../jikyu/"><strong>実質時給</strong></a><a href="../mokuhyo-uriage/"><strong>目標 必要販売数</strong></a><a href="../shotokuzei/"><strong>所得税 速算表</strong></a><a href="../juminzei/"><strong>住民税の目安</strong></a><a href="../furusato/"><strong>ふるさと納税 上限</strong></a><a href="../shokibo-kyosai/"><strong>小規模企業共済 節税</strong></a><a href="../yotei-nozei/"><strong>予定納税</strong></a><a href="../sonekibunki/"><strong>損益分岐点</strong></a><a href="../kyuyo-shotoku/"><strong>給与所得控除</strong></a></div></div></main><footer><div class="wrap">
+<p>※当サイトの計算結果は目安であり、税務・法律上の助言ではありません。利用により生じた損害について責任を負いかねます。</p>
+<p><a href="../about/">運営者情報・免責事項</a> ／ <a href="../privacy/">プライバシーポリシー</a></p>
+<p>© 2026 個人事業・副業の無料かんたん計算ツール</p></div></footer><script src="../assets/calc.js"></script>
+<script>
+var $=function(i){return document.getElementById(i)};
+
+function run(){var a=parseInt($('am').value,10)||0,r=parseFloat($('rt').value),q=parseFloat($('pd').value),y=Calc.yen;
+ if(a<=0){$('out').innerHTML='金額を入力してください。';return;}
+ var d=Calc.keikasochi(a,r,q);
+ $('out').innerHTML='<table><tr><td>支払額に含まれる消費税</td><td>'+y(d.tax)+'</td></tr><tr><td class="big">控除できる消費税額（'+Math.round(q*100)+'%）</td><td class="big">'+y(d.deduct)+'</td></tr><tr><td>控除できない消費税額（負担増）</td><td>'+y(d.lost)+'</td></tr></table><p class="small">本則課税で、課税仕入れが対象の場合の目安です。簡易課税や2割・3割特例を使う場合、仕入税額控除の計算自体が不要です。</p>';}
+$('go').onclick=run;['am','rt','pd'].forEach(function(i){$(i).addEventListener('input',run)});run();
+</script></body></html>

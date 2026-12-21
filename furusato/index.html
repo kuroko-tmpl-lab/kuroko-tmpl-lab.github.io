@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ふるさと納税 控除上限額 計算ツール（目安）</title>
+<meta name="description" content="住民税の所得割額（または課税所得）から、ふるさと納税の控除上限額の目安を計算。総務省の控除の仕組みに基づく計算式。無料・登録不要。">
+<link rel="canonical" href="https://kuroko-tmpl-lab.github.io/furusato/">
+<meta property="og:type" content="website"><meta property="og:title" content="ふるさと納税 控除上限額 計算ツール（目安）">
+<meta property="og:description" content="住民税の所得割額（または課税所得）から、ふるさと納税の控除上限額の目安を計算。総務省の控除の仕組みに基づく計算式。無料・登録不要。"><meta property="og:url" content="https://kuroko-tmpl-lab.github.io/furusato/">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="../assets/style.css">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebSite", "name": "個人事業・副業の無料かんたん計算ツール", "url": "https://kuroko-tmpl-lab.github.io/"}, {"@context": "https://schema.org", "@type": "WebApplication", "name": "ふるさと納税の上限額 目安", "url": "https://kuroko-tmpl-lab.github.io/furusato/", "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "inLanguage": "ja", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "JPY"}, "description": "住民税の所得割額（または課税所得）から、ふるさと納税の控除上限額の目安を計算。総務省の控除の仕組みに基づく計算式。無料・登録不要。"}]</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "上限額を超えて寄附するとどうなりますか？", "acceptedAnswer": {"@type": "Answer", "text": "超えた分は税金から引かれず、全額が自己負担になります。返礼品の価値より負担が大きくなる場合もあります。"}}, {"@type": "Question", "name": "個人事業主でも使えますか？", "acceptedAnswer": {"@type": "Answer", "text": "使えます。ただし、事業所得は年ごとに変わるため、その年の所得見込みで上限額を考える必要があります。確定申告での寄附金控除の手続きが必要です。"}}, {"@type": "Question", "name": "この計算は正確ですか？", "acceptedAnswer": {"@type": "Answer", "text": "あくまで目安です。正確な上限額は、住民税の課税証明書などをもとにした各ポータルサイトのシミュレーションや、自治体への確認で確かめてください。"}}]}</script>
+</head><body><header class="site"><div class="wrap"><a class="logo" href="../">個人事業・副業の無料かんたん計算ツール</a>
+<nav class="top"><a href="../gensen/">源泉徴収</a><a href="../shohizei/">消費税</a><a href="../aoiro-koujo/">青色控除</a><a href="../guide/">解説記事</a><a href="../#tools">ツール一覧</a></nav></div></header><main><div class="wrap"><p class="small"><a href="../">トップ</a> › ふるさと納税 上限</p>
+<h1>ふるさと納税の上限額 目安</h1><p class="lead">自己負担2,000円で寄附できる上限額の目安を計算します。</p>
+<div class="notice">この計算結果は<strong>目安</strong>です。税務上の判断を保証するものではありません。実際の申告・支払いは、国税庁の最新情報で確認するか、税務署・税理士にご相談ください。（最終更新: 2026-12-21）</div>
+<div class="card"><label for="mode">入力する情報</label><select id="mode"><option value="shotokuwari">住民税の所得割額が分かる（通知書などで確認）</option><option value="taxable">課税所得から概算する</option></select>
+<div id="b1"><label for="sw">住民税の所得割額（円）</label><input id="sw" type="number" inputmode="numeric" min="0" value="200000">
+<label for="rt">所得税の税率</label><select id="rt"><option value="0.05">5%</option><option value="0.10">10%</option><option value="0.20" selected>20%</option><option value="0.23">23%</option><option value="0.33">33%</option><option value="0.40">40%</option><option value="0.45">45%</option></select></div>
+<div id="b2" style="display:none"><label for="ti">課税所得金額（円）</label><input id="ti" type="number" inputmode="numeric" min="0" value="3000000"></div>
+<p class="small">給与がある方は、会社から配られる「特別徴収税額の通知書」に所得割額が載っています。個人事業主は、市区町村の通知書で確認できます。</p><button id="go" type="button">計算する</button><div id="out" class="result" aria-live="polite"></div></div>
+<h2>あわせて使いたいツール</h2><div class="list"><a href="../juminzei/"><strong>住民税の目安</strong><span>課税所得から、住民税の所得割と均等割の目安を計算します（調整控除前の概算）。</span></a><a href="../shotokuzei/"><strong>所得税 速算表</strong><span>課税所得金額を入れると、所得税と復興特別所得税の合計額、適用される税率を表示します。</span></a><a href="../kyuyo-shotoku/"><strong>給与所得控除</strong><span>年間の給与収入から、給与所得控除額と給与所得の目安を計算します。</span></a></div>
+<div class="cta"><strong>記録・書類づくりをもっと楽に</strong><br><span class="small">経費・売上を1つのファイルで記録したい方向けのExcel/スプレッドシートテンプレートです。</span><br><a class="btn" href="https://kuroko-tmpl.booth.pm/items/9421059" rel="noopener" target="_blank">副業・個人事業の収支管理テンプレート（BOOTH）</a></div>
+<h2>計算のしかた・ポイント</h2><p>ふるさと納税で、自己負担2,000円だけで寄附できる上限額は、<code>住民税の所得割額 × 20% ÷ (90% − 所得税率 × 1.021) ＋ 2,000円</code> という式で目安を出せます（総務省の控除の仕組みから導かれる式です）。</p>
+<p>「課税所得から概算」を選んだ場合は、住民税の所得割額を課税所得の10%程度、所得税率を速算表から求めて計算します。住民税の控除額が所得税と異なるため、実際とずれることがあります。</p>
+<p class="small">給与所得者で、ワンストップ特例を使う・確定申告で寄附金控除を受けるなど、手続きの方法により控除の現れ方が変わります。事業の所得が大きく変動する年は、上限額も変わります。寄附の前に、お住まいの自治体や総務省の案内も確認してください。</p>
+<h2>よくある質問</h2><h3>上限額を超えて寄附するとどうなりますか？</h3><p>超えた分は税金から引かれず、全額が自己負担になります。返礼品の価値より負担が大きくなる場合もあります。</p><h3>個人事業主でも使えますか？</h3><p>使えます。ただし、事業所得は年ごとに変わるため、その年の所得見込みで上限額を考える必要があります。確定申告での寄附金控除の手続きが必要です。</p><h3>この計算は正確ですか？</h3><p>あくまで目安です。正確な上限額は、住民税の課税証明書などをもとにした各ポータルサイトのシミュレーションや、自治体への確認で確かめてください。</p>
+<h2>参考（公的情報）</h2><ul><li><a href="https://www.soumu.go.jp/main_sosiki/jichi_zeisei/czaisei/czaisei_seido/furusato/mechanism/deduction.html" rel="noopener" target="_blank">総務省 ふるさと納税のしくみ（控除額の計算）</a></li><li><a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/2260.htm" rel="noopener" target="_blank">国税庁 No.2260 所得税の税率</a></li></ul>
+<p class="small">最終更新: 2026-12-21。制度は改正されることがあります。最新の情報は必ず公的ページでご確認ください。</p>
+<h2>そのほかのツール</h2><div class="list"><a href="../gensen/"><strong>源泉徴収 計算</strong></a><a href="../shohizei/"><strong>消費税 税込税抜</strong></a><a href="../keihi-anbun/"><strong>経費 按分</strong></a><a href="../aoiro-koujo/"><strong>青色申告 65万円</strong></a><a href="../fukugyo-20man/"><strong>副業 20万円</strong></a><a href="../inshi-ryoshusho/"><strong>領収書 印紙</strong></a><a href="../genka-shokyaku/"><strong>減価償却 定額法</strong></a><a href="../tesuryo/"><strong>手数料 手取り</strong></a><a href="../hiwari/"><strong>日割り計算</strong></a><a href="../rieki-ritsu/"><strong>利益率 原価率</strong></a><a href="../jikyu/"><strong>実質時給</strong></a><a href="../mokuhyo-uriage/"><strong>目標 必要販売数</strong></a><a href="../kani-kazei/"><strong>簡易課税 比較</strong></a><a href="../invoice-keikasochi/"><strong>インボイス経過措置</strong></a><a href="../menzei-hantei/"><strong>免税事業者 判定</strong></a><a href="../shokibo-kyosai/"><strong>小規模企業共済 節税</strong></a><a href="../yotei-nozei/"><strong>予定納税</strong></a><a href="../sonekibunki/"><strong>損益分岐点</strong></a></div></div></main><footer><div class="wrap">
+<p>※当サイトの計算結果は目安であり、税務・法律上の助言ではありません。利用により生じた損害について責任を負いかねます。</p>
+<p><a href="../about/">運営者情報・免責事項</a> ／ <a href="../privacy/">プライバシーポリシー</a></p>
+<p>© 2026 個人事業・副業の無料かんたん計算ツール</p></div></footer><script src="../assets/calc.js"></script>
+<script>
+var $=function(i){return document.getElementById(i)};
+
+function run(){var m=$('mode').value,y=Calc.yen,sw,r;
+ $('b1').style.display=m==='shotokuwari'?'block':'none';$('b2').style.display=m==='taxable'?'block':'none';
+ if(m==='shotokuwari'){sw=parseInt($('sw').value,10)||0;r=parseFloat($('rt').value);}
+ else{var t=parseInt($('ti').value,10)||0;sw=Math.floor(t/1000)*100;r=Calc.taxRate(t);}
+ if(sw<=0){$('out').innerHTML='金額を入力してください。';return;}
+ var v=Calc.furusato(sw,r);
+ $('out').innerHTML='<table><tr><td>住民税の所得割額（使用値）</td><td>'+y(sw)+'</td></tr><tr><td>所得税の税率（使用値）</td><td>'+Math.round(r*100)+'%</td></tr><tr><td class="big">寄附の上限額の目安</td><td class="big">'+y(v)+'</td></tr></table><p class="small">自己負担は2,000円です。上限を超えた分は全額が自己負担になります。余裕を見て、目安の8〜9割程度にとどめる考え方もあります。</p>';}
+$('go').onclick=run;['mode','sw','rt','ti'].forEach(function(i){$(i).addEventListener('input',run)});run();
+</script></body></html>

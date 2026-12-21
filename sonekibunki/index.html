@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>損益分岐点 計算ツール（必要な販売数・売上の目安）</title>
+<meta name="description" content="固定費・販売価格・変動費から、損益分岐点の販売数と売上高を計算。目標利益を入れた必要販売数も表示。副業・ネット販売の計画に。無料・登録不要。">
+<link rel="canonical" href="https://kuroko-tmpl-lab.github.io/sonekibunki/">
+<meta property="og:type" content="website"><meta property="og:title" content="損益分岐点 計算ツール（必要な販売数・売上の目安）">
+<meta property="og:description" content="固定費・販売価格・変動費から、損益分岐点の販売数と売上高を計算。目標利益を入れた必要販売数も表示。副業・ネット販売の計画に。無料・登録不要。"><meta property="og:url" content="https://kuroko-tmpl-lab.github.io/sonekibunki/">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="../assets/style.css">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebSite", "name": "個人事業・副業の無料かんたん計算ツール", "url": "https://kuroko-tmpl-lab.github.io/"}, {"@context": "https://schema.org", "@type": "WebApplication", "name": "損益分岐点（販売数・売上）かんたん計算", "url": "https://kuroko-tmpl-lab.github.io/sonekibunki/", "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "inLanguage": "ja", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "JPY"}, "description": "固定費・販売価格・変動費から、損益分岐点の販売数と売上高を計算。目標利益を入れた必要販売数も表示。副業・ネット販売の計画に。無料・登録不要。"}]</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "固定費と変動費の分け方は？", "acceptedAnswer": {"@type": "Answer", "text": "毎月一定でかかるものが固定費、売れた数に応じて増えるものが変動費です。迷う費用は、固定費として扱うと安全側（必要な販売数が増える側）になります。"}}, {"@type": "Question", "name": "手数料率が決まっている場合は？", "acceptedAnswer": {"@type": "Answer", "text": "1個あたりの手数料額（価格×料率）を変動費に含めて入力してください。"}}]}</script>
+</head><body><header class="site"><div class="wrap"><a class="logo" href="../">個人事業・副業の無料かんたん計算ツール</a>
+<nav class="top"><a href="../gensen/">源泉徴収</a><a href="../shohizei/">消費税</a><a href="../aoiro-koujo/">青色控除</a><a href="../guide/">解説記事</a><a href="../#tools">ツール一覧</a></nav></div></header><main><div class="wrap"><p class="small"><a href="../">トップ</a> › 損益分岐点</p>
+<h1>損益分岐点（販売数・売上）かんたん計算</h1><p class="lead">赤字にならない販売数と売上の目安を計算します。</p>
+<div class="notice">この計算結果は<strong>目安</strong>です。税務上の判断を保証するものではありません。実際の申告・支払いは、国税庁の最新情報で確認するか、税務署・税理士にご相談ください。（最終更新: 2026-12-21）</div>
+<div class="card"><div class="row"><div><label for="fx">固定費（円・月額または期間合計）</label><input id="fx" type="number" inputmode="numeric" min="0" value="30000"></div>
+<div><label for="pr">1個の販売価格（円）</label><input id="pr" type="number" inputmode="numeric" min="0" value="1500"></div></div>
+<div class="row"><div><label for="vc">1個あたりの変動費（円・原価や手数料など）</label><input id="vc" type="number" inputmode="numeric" min="0" value="300"></div>
+<div><label for="tg">目標利益（円・任意）</label><input id="tg" type="number" inputmode="numeric" min="0" value="20000"></div></div><button id="go" type="button">計算する</button><div id="out" class="result" aria-live="polite"></div></div>
+<h2>あわせて使いたいツール</h2><div class="list"><a href="../mokuhyo-uriage/"><strong>目標 必要販売数</strong><span>目標利益から、必要な販売数と売上の目安を計算します。</span></a><a href="../rieki-ritsu/"><strong>利益率 原価率</strong><span>原価と販売価格から利益率を計算します。目標の利益率から販売価格の逆算もできます。</span></a><a href="../tesuryo/"><strong>手数料 手取り</strong><span>手数料率と固定手数料を入れて、手元に残る額を計算します。希望額から必要な販売価格も逆算できます。</span></a></div>
+<div class="cta"><strong>記録・書類づくりをもっと楽に</strong><br><span class="small">経費・売上を1つのファイルで記録したい方向けのExcel/スプレッドシートテンプレートです。</span><br><a class="btn" href="https://kuroko-tmpl.booth.pm/items/9421059" rel="noopener" target="_blank">副業・個人事業の収支管理テンプレート（BOOTH）</a></div>
+<h2>計算のしかた・ポイント</h2><p><strong>損益分岐点</strong>は、利益がちょうどゼロになる売上（販売数）です。<code>損益分岐点の販売数 ＝ 固定費 ÷ （販売価格 − 変動費）</code> で求められます。これを超えると黒字、下回ると赤字です。</p>
+<p>固定費は、売上にかかわらずかかる費用（サイト維持費、ツール代、家賃など）、変動費は、1個売るごとにかかる費用（原価、手数料など）です。目標の利益がある場合は、分子に目標利益を足して求めます。</p>
+<p class="small">「目標売上」ツールでも、手数料率を指定した必要販売数を計算できます。</p>
+<h2>よくある質問</h2><h3>固定費と変動費の分け方は？</h3><p>毎月一定でかかるものが固定費、売れた数に応じて増えるものが変動費です。迷う費用は、固定費として扱うと安全側（必要な販売数が増える側）になります。</p><h3>手数料率が決まっている場合は？</h3><p>1個あたりの手数料額（価格×料率）を変動費に含めて入力してください。</p>
+<h2>参考（公的情報）</h2><ul><li><a href="https://mirasapo-plus.go.jp/" rel="noopener" target="_blank">中小企業庁 ミラサポplus</a></li></ul>
+<p class="small">最終更新: 2026-12-21。制度は改正されることがあります。最新の情報は必ず公的ページでご確認ください。</p>
+<h2>そのほかのツール</h2><div class="list"><a href="../gensen/"><strong>源泉徴収 計算</strong></a><a href="../shohizei/"><strong>消費税 税込税抜</strong></a><a href="../keihi-anbun/"><strong>経費 按分</strong></a><a href="../aoiro-koujo/"><strong>青色申告 65万円</strong></a><a href="../fukugyo-20man/"><strong>副業 20万円</strong></a><a href="../inshi-ryoshusho/"><strong>領収書 印紙</strong></a><a href="../genka-shokyaku/"><strong>減価償却 定額法</strong></a><a href="../hiwari/"><strong>日割り計算</strong></a><a href="../jikyu/"><strong>実質時給</strong></a><a href="../shotokuzei/"><strong>所得税 速算表</strong></a><a href="../juminzei/"><strong>住民税の目安</strong></a><a href="../furusato/"><strong>ふるさと納税 上限</strong></a><a href="../kani-kazei/"><strong>簡易課税 比較</strong></a><a href="../invoice-keikasochi/"><strong>インボイス経過措置</strong></a><a href="../menzei-hantei/"><strong>免税事業者 判定</strong></a><a href="../shokibo-kyosai/"><strong>小規模企業共済 節税</strong></a><a href="../yotei-nozei/"><strong>予定納税</strong></a><a href="../kyuyo-shotoku/"><strong>給与所得控除</strong></a></div></div></main><footer><div class="wrap">
+<p>※当サイトの計算結果は目安であり、税務・法律上の助言ではありません。利用により生じた損害について責任を負いかねます。</p>
+<p><a href="../about/">運営者情報・免責事項</a> ／ <a href="../privacy/">プライバシーポリシー</a></p>
+<p>© 2026 個人事業・副業の無料かんたん計算ツール</p></div></footer><script src="../assets/calc.js"></script>
+<script>
+var $=function(i){return document.getElementById(i)};
+
+function run(){var g=function(i){return parseFloat($(i).value)||0},y=Calc.yen;
+ if(g('pr')<=0){$('out').innerHTML='販売価格を入力してください。';return;}
+ var d=Calc.bep(g('fx'),g('pr'),g('vc'),g('tg'));
+ if(!d){$('out').innerHTML='1個あたりの利益（価格−変動費）がプラスになる必要があります。';return;}
+ $('out').innerHTML='<table><tr><td>1個あたりの利益（限界利益）</td><td>'+y(d.per)+'</td></tr><tr><td class="big">損益分岐点の販売数</td><td class="big">'+d.units+'個</td></tr><tr><td>損益分岐点の売上高</td><td>'+y(d.sales)+'</td></tr><tr><td class="big">目標利益に必要な販売数</td><td class="big">'+d.unitsTarget+'個</td></tr><tr><td>そのときの売上</td><td>'+y(d.salesTarget)+'</td></tr></table><p class="small">税金は考慮していません。販売数の目標は、集客できる見込みと照らして使ってください。</p>';}
+$('go').onclick=run;['fx','pr','vc','tg'].forEach(function(i){$(i).addEventListener('input',run)});run();
+</script></body></html>
